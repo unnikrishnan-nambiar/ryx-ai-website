@@ -105,7 +105,7 @@ export default function ServicesPage() {
                                                         Ferry, our AI salesperson for websites
                                                     </h3>
                                                     <p className="mt-3 text-lg text-white/80">
-                                                        Learns from your website, answers every visitor, qualifies leads and books meetings. Live in a day.
+                                                        Learns from your website, answers every visitor, qualifies leads and books meetings. Live in minutes.
                                                     </p>
                                                     <p className="mt-6 text-white/80">Early-access pricing on request. Premium is coming soon.</p>
                                                     <div className="mt-7 flex flex-wrap gap-3">

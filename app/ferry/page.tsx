@@ -8,6 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import Button from '@/components/ui/Button';
 import BrowserFerry from '@/components/visuals/BrowserFerry';
 import LeadsDashboard from '@/components/visuals/LeadsDashboard';
+import SeeItSell from '@/components/visuals/SeeItSell';
 import SolutionScene from '@/components/animations/SolutionScene';
 import Reveal from '@/components/motion/Reveal';
 import { ferryAnalytics, ferryFaq, ferryFeatures, ferrySteps } from '@/data/ferry';
@@ -16,8 +17,8 @@ import { ferryFaqLd, ferryLd } from '@/lib/structuredData';
 
 export const metadata = pageMetadata(
     '/ferry',
-    'Ferry - AI Website Sales Agent by RYX AI',
-    'Ferry is an AI sales agent built from your own website. It answers visitors, qualifies leads and books meetings around the clock. Early access open.'
+    'Ferry by RYX AI - AI Sales and Marketing Agent for Your Website',
+    'Every company has a website. Ferry turns yours into a sales agent: it answers visitors, shows products, qualifies leads and books meetings around the clock. Works on any website, live in minutes. Early access open.'
 );
 
 const problems = [
@@ -42,31 +43,62 @@ export default function FerryPage() {
                         <div className="absolute inset-0 bg-[radial-gradient(50%_60%_at_20%_35%,rgba(214,168,78,0.22),transparent_70%),radial-gradient(50%_60%_at_85%_60%,rgba(61,90,254,0.35),transparent_70%)]" />
                         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_70%_at_50%_40%,#000,transparent)]" />
                     </div>
-                    <div className="container-content relative grid items-center gap-14 pb-20 pt-14 sm:pt-20 lg:grid-cols-[1.1fr_1fr] lg:pb-28">
+                    <div className="container-content relative grid items-center gap-14 pb-12 pt-14 sm:pt-20 lg:grid-cols-[1.1fr_1fr] lg:pb-14">
                         <div className="hero-in">
-                            <p className="text-lg font-semibold text-gold">Launching soon. Early access is open.</p>
+                            <p className="text-lg font-semibold text-gold">AI sales and marketing agent · Early access</p>
                             <h1 className="headline mt-3 bg-gradient-to-br from-[#fff3d6] via-gold to-[#a8782a] bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px] lg:text-[180px]">
                                 Ferry
                             </h1>
                             <p className="mt-4 max-w-[560px] text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
-                                The AI sales agent for your website, built from your own website.
+                                Every company has a website. Ferry turns yours into a sales agent.
                             </p>
                             <p className="lede mt-5 max-w-[540px] text-white/80">
-                                It answers visitors, qualifies leads and books meetings, around the clock. Try the conversation on the right.
+                                Up to 98% of website traffic leaves without buying or getting in touch. Ferry adds an agent to that same site that sells like your
+                                best salesperson: it answers, nudges, and books a time or shows the product. Try it on the right.
                             </p>
                             <div className="mt-9 flex flex-wrap gap-3">
                                 <Button href="/contact?interest=ferry#early-access" variant="light">
                                     Get early access
                                 </Button>
                                 <Button href="#pricing" variant="outline-night">
-                                    See pricing
+                                    See plans
                                 </Button>
                             </div>
-                            <p className="mt-5 text-white/80">Early-access pricing on request. Live in a day.</p>
+                            <p className="mt-5 text-white/80">Early-access pricing on request. Live in minutes.</p>
                         </div>
                         <div className="hero-in flex lg:justify-end" style={{ animationDelay: '200ms' }}>
                             <FerryDemo />
                         </div>
+                    </div>
+                    <div className="container-content relative pb-16 sm:pb-20">
+                        <dl className="grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+                            {[
+                                ['Works on', 'Any website, e.g. Shopify'],
+                                ['Time to live', 'Live in minutes'],
+                                ['Learns from', 'Web, PDF, Word, decks'],
+                                ['Booking', 'Your calendar, in the chat']
+                            ].map(([k, v]) => (
+                                <div key={k} className="bg-[#0b1030] px-6 py-5">
+                                    <dt className="text-sm font-semibold uppercase tracking-[0.12em] text-gold">{k}</dt>
+                                    <dd className="mt-1.5 text-lg font-semibold">{v}</dd>
+                                </div>
+                            ))}
+                        </dl>
+                    </div>
+                </section>
+
+                {/* See it sell: from the Ferry product sheet */}
+                <section className="bg-[#070A1F] text-white">
+                    <div className="container-content border-t border-white/10 py-24 sm:py-28">
+                        <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">See it sell</h2>
+                        <p className="lede mt-5 max-w-[600px] text-white/75">
+                            Ferry sells products and services. It can show the right product and add it to the cart, or offer open times and book the
+                            visit, all inside the chat.
+                        </p>
+                        <div className="mt-12">
+                            <SeeItSell />
+                        </div>
+                        <p className="mt-4 text-sm text-white/60">Example conversations. Illustration.</p>
                     </div>
                 </section>
 
@@ -195,8 +227,8 @@ export default function FerryPage() {
                 </section>
 
                 <CtaBand
-                    title="Put Ferry on your website and be first in line."
-                    body="Early access is open. Tell us about your business and your website, and we’ll get your agent live."
+                    title="Early adopters only. Contact us for early access."
+                    body="We’re onboarding a small group of early customers and setting Ferry up for each of them. Tell us about your business and your website."
                 />
             </main>
             <Footer />

@@ -137,14 +137,14 @@ export default function Home() {
                     />
                     <div className="container-content relative grid items-center gap-14 py-24 sm:py-32 lg:grid-cols-[1fr_1.15fr]">
                         <Reveal>
-                            <p className="text-lg font-semibold text-white/85">Our product, launching soon</p>
+                            <p className="text-lg font-semibold text-white/85">AI sales and marketing agent · Early access</p>
                             <h2 className="headline mt-3 text-[96px] sm:text-[150px]">Ferry</h2>
                             <p className="mt-4 max-w-[520px] text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
-                                An AI salesperson for your website, built from your own website.
+                                Every company has a website. Ferry turns yours into a sales agent.
                             </p>
                             <p className="lede mt-5 max-w-[520px] text-white/85">
-                                Give it your URL. It reads your pages and PDFs, answers visitors, qualifies the serious ones and books the meeting. Live in a
-                                day with one script tag.
+                                Up to 98% of website traffic leaves without buying or getting in touch. Ferry sells like your best salesperson: it answers,
+                                nudges, and books a time or shows the product. Live in minutes, on any website.
                             </p>
                             <p className="mt-8 text-lg">
                                 Early-access pricing on request. Premium is coming

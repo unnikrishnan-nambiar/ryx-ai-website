@@ -75,7 +75,7 @@ export const demoScenarios: DemoScenario[] = [
         say: ['Booked. You’ll get a confirmation shortly, and our sales team has your details and what you asked about.'],
       },
     },
-    lead: ['Wants a 2-bedroom, ready to move', 'Asked about prices and home loans', 'Site visit booked through Cal.com'],
+    lead: ['Wants a 2-bedroom, ready to move', 'Asked about prices and home loans', 'Site visit booked in the chat'],
   },
   {
     id: 'clinic',
@@ -121,7 +121,7 @@ export const demoScenarios: DemoScenario[] = [
         say: ['You’re booked. We’ll send a reminder the day before. See you then.'],
       },
     },
-    lead: ['Interested in braces or aligners', 'Asked about price and payment plans', 'Consultation booked through Cal.com'],
+    lead: ['Interested in braces or aligners', 'Asked about price and payment plans', 'Consultation booked in the chat'],
   },
   {
     id: 'institute',
@@ -163,6 +163,6 @@ export const demoScenarios: DemoScenario[] = [
         say: ['Done. A counsellor will call you at that time with everything you asked about.'],
       },
     },
-    lead: ['Interested in data analytics', 'Asked about fees and placements', 'Counselling call booked through Cal.com'],
+    lead: ['Interested in data analytics', 'Asked about fees and placements', 'Counselling call booked in the chat'],
   },
 ];
