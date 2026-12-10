@@ -23,7 +23,7 @@ export const C = {
   amberLight: '#FDF1D8',
   rose: '#C2414B',
   roseLight: '#FCE8EA',
-  gold: '#D6A84E',
+  gold: '#FFB678',
   night: '#111317',
 };
 

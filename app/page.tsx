@@ -56,7 +56,7 @@ export default function Home() {
                 {/* Hero: the AI core, live in 3D */}
                 <section className="relative -mt-[68px] overflow-hidden pt-[68px] text-white">
                     <div aria-hidden className="pointer-events-none absolute inset-0">
-                        <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_70%_45%,rgba(61,90,254,0.35),transparent_70%),radial-gradient(40%_40%_at_85%_80%,rgba(155,92,255,0.22),transparent_70%)]" />
+                        <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_70%_45%,rgba(61,90,254,0.35),transparent_70%),radial-gradient(40%_40%_at_85%_80%,rgba(140,156,255,0.22),transparent_70%)]" />
                         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_60%_at_50%_40%,#000,transparent)]" />
                         <HeroScene className="absolute inset-0 opacity-60 lg:opacity-100" />
                         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-[#070A1F]" />
@@ -280,7 +280,7 @@ export default function Home() {
                         <ol className="mt-16 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-5">
                             {method.map((step, i) => (
                                 <Reveal as="li" key={step.title} delay={i * 100} className="relative border-t border-white/15 pt-6">
-                                    <span aria-hidden className="absolute -top-px left-0 h-0.5 w-16 bg-gradient-to-r from-signal-glow to-[#9b5cff]" />
+                                    <span aria-hidden className="absolute -top-px left-0 h-0.5 w-16 bg-gradient-to-r from-signal-glow to-[#8c9cff]" />
                                     <p className="tnum font-display text-5xl font-bold tracking-tight text-signal-glow">{i + 1}</p>
                                     <h3 className="mt-4 font-display text-2xl font-bold tracking-tight">{step.title}</h3>
                                     <p className="mt-2 text-lg leading-relaxed text-white/70">{step.body}</p>
@@ -305,7 +305,7 @@ export default function Home() {
 
                 {/* Live voice demo */}
                 <section className="relative overflow-hidden text-white">
-                    <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_50%,rgba(155,92,255,0.25),transparent_70%)]" />
+                    <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_50%,rgba(140,156,255,0.25),transparent_70%)]" />
                     <div className="container-content relative py-24 sm:py-32">
                         <VoiceDemo />
                     </div>

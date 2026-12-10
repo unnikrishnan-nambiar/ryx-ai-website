@@ -65,7 +65,7 @@ export default function VoiceDemo() {
           {bars.map((h, n) => (
             <span
               key={n}
-              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-gradient-to-t from-signal to-[#9b5cff]"
+              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-gradient-to-t from-signal to-[#8c9cff]"
               style={{ height: `${h * 100}%`, animationDelay: `${n * 45}ms` }}
             />
           ))}

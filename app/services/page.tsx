@@ -145,7 +145,7 @@ export default function ServicesPage() {
                         <ol className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
                             {method.map((m, i) => (
                                 <Reveal as="li" key={m.title} delay={i * 100} className="relative border-t border-white/15 pt-6">
-                                    <span aria-hidden className="absolute -top-px left-0 h-0.5 w-12 bg-gradient-to-r from-signal-glow to-[#9b5cff]" />
+                                    <span aria-hidden className="absolute -top-px left-0 h-0.5 w-12 bg-gradient-to-r from-signal-glow to-[#8c9cff]" />
                                     <p className="tnum font-display text-4xl font-bold text-signal-glow">{i + 1}</p>
                                     <h3 className="mt-3 font-display text-2xl font-bold tracking-tight">{m.title}</h3>
                                     <p className="mt-2 leading-relaxed text-white/70">{m.body}</p>

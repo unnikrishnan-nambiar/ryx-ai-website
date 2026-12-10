@@ -97,7 +97,7 @@ export default function BrowserFerry({ className = '' }: { className?: string })
                 <p
                   key={i}
                   className={`max-w-[85%] animate-arrive rounded-2xl px-3 py-2 ${
-                    m.from === 'visitor' ? 'ml-auto rounded-br-md bg-signal text-white' : 'rounded-bl-md bg-paper'
+                    m.from === 'visitor' ? 'ml-auto rounded-br-md bg-ferry text-white' : 'rounded-bl-md bg-paper'
                   }`}
                 >
                   {m.text}

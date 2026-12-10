@@ -14,7 +14,7 @@ export default function PageHero({
   return (
     <section className="relative -mt-[68px] overflow-hidden bg-[#070A1F] pt-[68px] text-white">
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-[radial-gradient(55%_70%_at_80%_30%,rgba(61,90,254,0.38),transparent_70%),radial-gradient(35%_45%_at_95%_90%,rgba(155,92,255,0.25),transparent_70%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(55%_70%_at_80%_30%,rgba(61,90,254,0.38),transparent_70%),radial-gradient(35%_45%_at_95%_90%,rgba(140,156,255,0.25),transparent_70%)]" />
         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_70%_at_60%_30%,#000,transparent)]" />
         <svg className="absolute -right-[30%] -top-[20%] h-[900px] w-[1300px] animate-orbit opacity-70" viewBox="0 0 1300 900" fill="none">
           <ellipse cx="650" cy="450" rx="600" ry="250" stroke="rgba(140,156,255,0.18)" transform="rotate(-18 650 450)" />
