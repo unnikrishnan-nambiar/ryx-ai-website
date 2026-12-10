@@ -138,7 +138,7 @@ export default function Home() {
                     <div className="container-content relative grid items-center gap-14 py-24 sm:py-32 lg:grid-cols-[1fr_1.15fr]">
                         <Reveal>
                             <p className="text-lg font-semibold text-white/85">AI sales and marketing agent · Early access</p>
-                            <h2 className="headline mt-3 bg-gradient-to-br from-[#e9fffb] via-ferry-light to-[#2aa494] bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px]">Ferry</h2>
+                            <h2 className="headline mt-3 bg-gradient-to-br from-[#ffe2c4] via-ember to-ember-deep bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px]">Ferry</h2>
                             <p className="mt-4 max-w-[520px] text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
                                 Every company has a website. Ferry turns yours into a sales agent.
                             </p>

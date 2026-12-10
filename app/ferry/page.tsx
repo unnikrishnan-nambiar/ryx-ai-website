@@ -45,8 +45,8 @@ export default function FerryPage() {
                     </div>
                     <div className="container-content relative grid items-center gap-14 pb-12 pt-14 sm:pt-20 lg:grid-cols-[1.1fr_1fr] lg:pb-14">
                         <div className="hero-in">
-                            <p className="text-lg font-semibold text-ferry-light">AI sales and marketing agent · Early access</p>
-                            <h1 className="headline mt-3 bg-gradient-to-br from-[#e9fffb] via-ferry-light to-[#1f8f82] bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px] lg:text-[180px]">
+                            <p className="text-lg font-semibold text-ember-light">AI sales and marketing agent · Early access</p>
+                            <h1 className="headline mt-3 bg-gradient-to-br from-[#ffe2c4] via-ember to-ember-deep bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px] lg:text-[180px]">
                                 Ferry
                             </h1>
                             <p className="mt-4 max-w-[560px] text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
@@ -79,7 +79,7 @@ export default function FerryPage() {
                                 ['Booking', 'Your calendar, in the chat']
                             ].map(([k, v]) => (
                                 <div key={k} className="bg-[#0b1030] px-6 py-5">
-                                    <dt className="text-sm font-semibold uppercase tracking-[0.12em] text-ferry-light">{k}</dt>
+                                    <dt className="text-sm font-semibold uppercase tracking-[0.12em] text-ember-light">{k}</dt>
                                     <dd className="mt-1.5 text-lg font-semibold">{v}</dd>
                                 </div>
                             ))}

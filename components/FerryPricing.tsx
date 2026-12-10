@@ -15,7 +15,7 @@ export default function FerryPricing() {
           >
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <h3 className="font-display text-3xl font-bold tracking-tight">{plan.name}</h3>
-              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-ferry-light'}`}>
+              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-ember-light'}`}>
                 {soon ? 'Coming soon' : 'Early access open'}
               </p>
             </div>
