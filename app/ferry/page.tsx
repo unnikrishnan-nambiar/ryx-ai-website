@@ -41,7 +41,7 @@ export default function FerryPage() {
                 {/* Hero: the product, working */}
                 <section className="relative -mt-[68px] overflow-hidden bg-[#070A1F] pt-[68px] text-white">
                     <div aria-hidden className="pointer-events-none absolute inset-0">
-                        <div className="absolute inset-0 bg-[radial-gradient(50%_60%_at_20%_35%,rgba(45,190,170,0.22),transparent_70%),radial-gradient(50%_60%_at_85%_60%,rgba(61,90,254,0.35),transparent_70%)]" />
+                        <div className="absolute inset-0 bg-[radial-gradient(50%_60%_at_20%_35%,rgba(240,138,60,0.18),transparent_70%),radial-gradient(50%_60%_at_85%_60%,rgba(61,90,254,0.35),transparent_70%)]" />
                         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_70%_at_50%_40%,#000,transparent)]" />
                     </div>
                     <div className="container-content relative grid items-center gap-14 pb-12 pt-14 sm:pt-20 lg:grid-cols-[1.1fr_1fr] lg:pb-14">
@@ -189,7 +189,7 @@ export default function FerryPage() {
                 </section>
 
                 {/* Analytics */}
-                <section className="bg-ferry-deep text-white">
+                <section className="bg-night text-white">
                     <div className="container-content py-24 sm:py-32">
                         <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">See how your agent and your website are doing, in one place</h2>
                         <div className="mt-14 grid items-start gap-14 lg:grid-cols-[1fr_1.2fr]">

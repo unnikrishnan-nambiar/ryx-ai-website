@@ -119,10 +119,10 @@ export default function Home() {
                 </section>
 
                 {/* Ferry: the product shot */}
-                <section className="relative overflow-hidden bg-ferry-deep text-white">
+                <section className="relative overflow-hidden bg-night text-white">
                     <div
                         aria-hidden
-                        className="absolute -right-40 -top-40 h-[640px] w-[640px] rounded-full bg-[radial-gradient(circle,rgba(110,216,199,0.28),transparent_65%)]"
+                        className="absolute -right-40 -top-40 h-[640px] w-[640px] rounded-full bg-[radial-gradient(circle,rgba(240,138,60,0.22),transparent_65%)]"
                     />
                     <div className="container-content relative grid items-center gap-14 py-24 sm:py-32 lg:grid-cols-[1fr_1.15fr]">
                         <Reveal>
