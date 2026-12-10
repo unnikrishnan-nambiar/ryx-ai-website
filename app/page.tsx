@@ -3,20 +3,16 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import CtaBand from '@/components/CtaBand';
 import Faq from '@/components/Faq';
-import LostRevenueCalculator from '@/components/LostRevenueCalculator';
 import MorningBrief from '@/components/MorningBrief';
 import NightLog from '@/components/NightLog';
 import Button from '@/components/ui/Button';
 import HeroScene from '@/components/three/HeroScene';
 import Reveal from '@/components/motion/Reveal';
-import LogoMarquee from '@/components/motion/LogoMarquee';
 import SolutionScene from '@/components/animations/SolutionScene';
 import BrowserFerry from '@/components/visuals/BrowserFerry';
 import LeadsDashboard from '@/components/visuals/LeadsDashboard';
 import { categories, useCases } from '@/data/useCases';
 import { method, pillars } from '@/data/services';
-import { asset } from '@/data/assets';
-import VoiceDemo from '@/components/visuals/VoiceDemo';
 
 const pillarItems: Record<string, string[]> = {
     train: ['Hands-on AI training for every team', 'AI opportunity audit and roadmap', 'Prompt libraries and team assistants', 'An AI-use policy your people follow'],
@@ -58,20 +54,13 @@ export default function Home() {
                     <div aria-hidden className="pointer-events-none absolute inset-0">
                         <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_70%_45%,rgba(61,90,254,0.35),transparent_70%),radial-gradient(40%_40%_at_85%_80%,rgba(140,156,255,0.22),transparent_70%)]" />
                         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_60%_at_50%_40%,#000,transparent)]" />
-                        <HeroScene className="absolute inset-0 opacity-60 lg:opacity-100" />
+                        <HeroScene className="absolute inset-0 opacity-30 sm:opacity-60 lg:opacity-100" />
                         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-[#070A1F]" />
                     </div>
 
                     <div className="container-content relative flex min-h-[calc(100svh-68px)] flex-col justify-center pb-16 pt-10 sm:pb-24">
-                        <p
-                            className="hero-in flex w-fit items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-sm text-white/85 backdrop-blur"
-                            style={{ animationDelay: '80ms' }}
-                        >
-                            <span className="relative flex h-2 w-2">
-                                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-whatsapp" />
-                                <span className="relative inline-flex h-2 w-2 rounded-full bg-whatsapp" />
-                            </span>
-                            An AI consultancy. We train, we build, we deliver.
+                        <p className="hero-in text-lg font-semibold text-white/70" style={{ animationDelay: '80ms' }}>
+                            We train. We build. We deliver.
                         </p>
                         <h1 className="hero-in headline mt-7 max-w-[880px] text-[48px] sm:text-[80px] lg:text-[96px]" style={{ animationDelay: '180ms' }}>
                             <span className="block">The AI consultancy</span>{' '}
@@ -95,7 +84,7 @@ export default function Home() {
                 <section className="relative text-white">
                     <div className="container-content py-24 sm:py-32">
                         <Reveal>
-                            <h2 className="headline max-w-[820px] text-[40px] sm:text-[64px]">Four ways we bring AI into your business</h2>
+                            <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">Four ways we bring AI into your business</h2>
                             <p className="lede mt-6 max-w-[600px] text-white/70">
                                 Start wherever you are. Most clients begin with training or a pilot, and grow from there once it has paid off.
                             </p>
@@ -103,7 +92,7 @@ export default function Home() {
                         <div className="mt-16 grid gap-6 md:grid-cols-2">
                             {pillars.map((p, i) => (
                                 <Reveal key={p.id} delay={i * 120}>
-                                    <article className="group h-full rounded-[28px] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-6 transition-transform duration-300 hover:-translate-y-0.5 sm:p-7">
+                                    <article className="group h-full rounded-[24px] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-6 transition-transform duration-300 hover:-translate-y-0.5 sm:p-7">
                                         <div className="overflow-hidden rounded-[20px] bg-card p-4">
                                             <SolutionScene name={p.scene} steps={p.steps} compact />
                                         </div>
@@ -171,7 +160,7 @@ export default function Home() {
                     <div className="container-content relative grid items-center gap-16 py-24 sm:py-32 lg:grid-cols-[1.1fr_1fr]">
                         <div>
                             <Reveal>
-                                <h2 className="headline max-w-[640px] text-[40px] sm:text-[64px]">You close at 7. Your customers don’t.</h2>
+                                <h2 className="headline max-w-[640px] text-[40px] sm:text-[56px]">You close at 7. Your customers don’t.</h2>
                                 <p className="lede mt-6 max-w-[540px] text-white/80">
                                     This is a night at a clinic running RYX AI. By 8 AM the owner has one message that says what happened.
                                 </p>
@@ -192,7 +181,7 @@ export default function Home() {
                 <section className="bg-paper text-ink">
                     <div className="container-content grid items-center gap-14 py-24 sm:py-32 lg:grid-cols-[1fr_1.2fr]">
                         <Reveal>
-                            <h2 className="headline text-[40px] sm:text-[60px]">Every conversation becomes a lead you can see</h2>
+                            <h2 className="headline text-[40px] sm:text-[56px]">Every conversation becomes a lead you can see</h2>
                             <p className="lede mt-6 max-w-[520px] text-ink-2">
                                 Who asked, what they want, how serious they are and what happens next. On a dashboard, in your CRM and in your morning WhatsApp.
                             </p>
@@ -223,7 +212,7 @@ export default function Home() {
 
                 {/* Use cases */}
                 <section className="bg-paper text-ink">
-                    <div className="container-content border-t border-rule py-24 sm:py-28">
+                    <div className="container-content border-t border-rule py-24 sm:py-32">
                         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                             <h2 className="headline max-w-[720px] text-[40px] sm:text-[56px]">Twelve jobs our AI already does</h2>
                             <Button href="/solutions" variant="outline">
@@ -258,24 +247,11 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* Calculator */}
-                <section className="bg-card text-ink">
-                    <div className="container-content py-24 sm:py-28">
-                        <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">What do slow replies cost you?</h2>
-                        <p className="lede mt-5 max-w-[560px] text-ink-2">
-                            Move the sliders to match your business. The answer is your own numbers multiplied together.
-                        </p>
-                        <div className="mt-12">
-                            <LostRevenueCalculator />
-                        </div>
-                    </div>
-                </section>
-
                 {/* How we work */}
                 <section className="text-white">
                     <div className="container-content py-24 sm:py-32">
                         <Reveal>
-                            <h2 className="headline max-w-[820px] text-[40px] sm:text-[64px]">How every engagement runs</h2>
+                            <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">How every engagement runs</h2>
                         </Reveal>
                         <ol className="mt-16 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-5">
                             {method.map((step, i) => (
@@ -290,57 +266,9 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* Tools */}
-                <section className="overflow-hidden text-white">
-                    <div className="container-content pb-10">
-                        <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">It works with what you already use</h2>
-                        <p className="lede mt-5 max-w-[620px] text-white/70">
-                            Your channels, your CRM and your calendar stay where they are. RYX AI plugs into them.
-                        </p>
-                    </div>
-                    <div className="pb-24 sm:pb-32">
-                        <LogoMarquee />
-                    </div>
-                </section>
-
-                {/* Live voice demo */}
-                <section className="relative overflow-hidden text-white">
-                    <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_50%,rgba(140,156,255,0.25),transparent_70%)]" />
-                    <div className="container-content relative py-24 sm:py-32">
-                        <VoiceDemo />
-                    </div>
-                </section>
-
-                {/* Ferry in 30 seconds */}
-                <section className="bg-paper text-ink">
-                    <div className="container-content grid items-center gap-12 py-24 sm:py-32 lg:grid-cols-[1fr_1.4fr]">
-                        <Reveal>
-                            <h2 className="headline text-[40px] sm:text-[60px]">Watch Ferry go live in 30 seconds</h2>
-                            <p className="lede mt-6 max-w-[460px] text-ink-2">
-                                From your website address to an AI salesperson answering your visitors. No developer, no long setup.
-                            </p>
-                            <Button href="/contact?interest=ferry#early-access" className="mt-8">
-                                Get early access
-                            </Button>
-                        </Reveal>
-                        <Reveal delay={150}>
-                            <video
-                                controls
-                                preload="none"
-                                playsInline
-                                poster={asset('/ferry-explainer-poster.jpg')}
-                                className="aspect-video w-full rounded-[24px] bg-night shadow-[0_40px_100px_-40px_rgba(12,16,36,0.55)]"
-                                aria-label="Ferry explainer video"
-                            >
-                                <source src={asset('/ferry-explainer.mp4')} type="video/mp4" />
-                            </video>
-                        </Reveal>
-                    </div>
-                </section>
-
                 {/* Questions buyers ask */}
                 <section className="bg-card text-ink">
-                    <div className="container-content grid gap-10 py-24 sm:py-28 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+                    <div className="container-content grid gap-10 py-24 sm:py-32 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
                         <div>
                             <h2 className="headline text-[40px] sm:text-[56px]">Questions buyers ask us</h2>
                             <p className="lede mt-5 text-ink-2">

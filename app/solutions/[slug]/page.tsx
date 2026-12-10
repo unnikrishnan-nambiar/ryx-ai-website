@@ -44,7 +44,7 @@ export default async function UseCasePage({ params }: Props) {
           title={u.title}
           intro={u.tagline}
           aside={
-            <div className="rounded-[28px] border border-white/10 bg-white/[0.05] p-3 shadow-[0_40px_100px_-40px_rgba(61,90,254,0.7)] backdrop-blur">
+            <div className="rounded-[24px] border border-white/10 bg-white/[0.05] p-3 shadow-[0_40px_100px_-40px_rgba(61,90,254,0.7)] backdrop-blur">
               <div className="rounded-[20px] bg-card p-4 sm:p-5">
                 <SolutionScene name={scene.name} steps={scene.steps} />
               </div>

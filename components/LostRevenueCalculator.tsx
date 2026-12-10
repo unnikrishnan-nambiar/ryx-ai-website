@@ -54,7 +54,7 @@ export default function LostRevenueCalculator() {
   const monthly = customers * value;
 
   return (
-    <div className="grid overflow-hidden rounded-[28px] bg-card shadow-[0_24px_70px_-40px_rgba(12,16,36,0.5)] lg:grid-cols-[1.15fr_1fr]">
+    <div className="grid overflow-hidden rounded-[24px] bg-card shadow-[0_24px_70px_-40px_rgba(12,16,36,0.5)] lg:grid-cols-[1.15fr_1fr]">
       <div className="space-y-7 p-6 sm:p-10">
         <Slider
           id="calc-enquiries"

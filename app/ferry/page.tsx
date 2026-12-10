@@ -9,6 +9,7 @@ import Button from '@/components/ui/Button';
 import BrowserFerry from '@/components/visuals/BrowserFerry';
 import LeadsDashboard from '@/components/visuals/LeadsDashboard';
 import SeeItSell from '@/components/visuals/SeeItSell';
+import LostRevenueCalculator from '@/components/LostRevenueCalculator';
 import SolutionScene from '@/components/animations/SolutionScene';
 import Reveal from '@/components/motion/Reveal';
 import { ferryAnalytics, ferryFaq, ferryFeatures, ferrySteps } from '@/data/ferry';
@@ -89,7 +90,7 @@ export default function FerryPage() {
 
                 {/* See it sell: from the Ferry product sheet */}
                 <section className="bg-[#070A1F] text-white">
-                    <div className="container-content border-t border-white/10 py-24 sm:py-28">
+                    <div className="container-content border-t border-white/10 py-24 sm:py-32">
                         <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">See it sell</h2>
                         <p className="lede mt-5 max-w-[600px] text-white/75">
                             Ferry sells products and services. It can show the right product and add it to the cart, or offer open times and book the
@@ -103,7 +104,7 @@ export default function FerryPage() {
                 </section>
 
                 {/* Problem */}
-                <section className="container-content grid gap-10 py-24 sm:py-28 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+                <section className="container-content grid gap-10 py-24 sm:py-32 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
                     <div>
                         <h2 className="headline text-[40px] sm:text-[56px]">You already paid to bring those visitors in.</h2>
                         <p className="lede mt-6 max-w-[480px] text-ink-2">
@@ -123,7 +124,7 @@ export default function FerryPage() {
 
                 {/* How it works: a real sequence */}
                 <section className="bg-card">
-                    <div className="container-content py-24 sm:py-28">
+                    <div className="container-content py-24 sm:py-32">
                         <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">A sales agent that builds itself from your website</h2>
                         <ol className="mt-14 grid gap-10 lg:grid-cols-3">
                             {ferrySteps.map((s, i) => (
@@ -155,7 +156,7 @@ export default function FerryPage() {
                     <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_70%_50%,rgba(61,90,254,0.35),transparent_70%)]" />
                     <div className="container-content relative grid items-center gap-14 py-24 sm:py-32 lg:grid-cols-[1fr_1.2fr]">
                         <Reveal>
-                            <h2 className="headline text-[40px] sm:text-[60px]">It lives on your site and talks like your best salesperson</h2>
+                            <h2 className="headline text-[40px] sm:text-[56px]">It lives on your site and talks like your best salesperson</h2>
                             <p className="lede mt-6 max-w-[520px] text-white/75">
                                 Ferry opens at the right moment, answers from your own pages, asks for a name and number when it fits, and books the visit. Your
                                 visitors never wait.
@@ -171,7 +172,7 @@ export default function FerryPage() {
                 </section>
 
                 {/* Features */}
-                <section className="container-content py-24 sm:py-28">
+                <section className="container-content py-24 sm:py-32">
                     <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">Everything in the box</h2>
                     <dl className="mt-12 grid gap-x-12 border-t border-rule md:grid-cols-2">
                         {ferryFeatures.map((f) => (
@@ -189,7 +190,7 @@ export default function FerryPage() {
 
                 {/* Analytics */}
                 <section className="bg-ferry-deep text-white">
-                    <div className="container-content py-24 sm:py-28">
+                    <div className="container-content py-24 sm:py-32">
                         <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">See how your agent and your website are doing, in one place</h2>
                         <div className="mt-14 grid items-start gap-14 lg:grid-cols-[1fr_1.2fr]">
                             <dl className="grid gap-10">
@@ -207,9 +208,22 @@ export default function FerryPage() {
                     </div>
                 </section>
 
+                {/* Calculator (moved from the home page) */}
+                <section className="bg-card text-ink">
+                    <div className="container-content py-24 sm:py-32">
+                        <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">What do slow replies cost you?</h2>
+                        <p className="lede mt-5 max-w-[560px] text-ink-2">
+                            Move the sliders to match your business. The answer is your own numbers multiplied together.
+                        </p>
+                        <div className="mt-12">
+                            <LostRevenueCalculator />
+                        </div>
+                    </div>
+                </section>
+
                 {/* Pricing */}
                 <section id="pricing" className="scroll-mt-20">
-                    <div className="container-content py-24 sm:py-28">
+                    <div className="container-content py-24 sm:py-32">
                         <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">Simple monthly pricing</h2>
                         <p className="lede mt-5 max-w-[560px] text-ink-2">Ferry is launching soon. Ask for early access and we’ll set you up first.</p>
                         <div className="mt-12">
@@ -220,7 +234,7 @@ export default function FerryPage() {
 
                 {/* FAQ */}
                 <section className="border-t border-rule">
-                    <div className="container-content grid gap-10 py-24 sm:py-28 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+                    <div className="container-content grid gap-10 py-24 sm:py-32 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
                         <h2 className="headline text-[40px] sm:text-[56px]">Before you ask</h2>
                         <Faq items={ferryFaq} />
                     </div>

@@ -9,7 +9,7 @@ export default function FerryPricing() {
         return (
           <div
             key={plan.name}
-            className={`flex flex-col rounded-[28px] p-7 sm:p-10 ${
+            className={`flex flex-col rounded-[24px] p-7 sm:p-10 ${
               soon ? 'border border-ink/20 text-ink' : 'bg-ferry-deep text-white'
             }`}
           >

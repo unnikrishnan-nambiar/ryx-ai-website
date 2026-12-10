@@ -8,6 +8,7 @@ import Reveal from '@/components/motion/Reveal';
 import { method, pillars, services } from '@/data/services';
 import SolutionScene from '@/components/animations/SolutionScene';
 import { pageMetadata } from '@/lib/metadata';
+import LogoMarquee from '@/components/motion/LogoMarquee';
 
 export const metadata = pageMetadata(
     '/services',
@@ -37,7 +38,7 @@ export default function ServicesPage() {
                         <div className="container-content py-20 sm:py-28">
                             <div className="grid items-center gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
                                 <Reveal>
-                                    <h2 className="headline text-[40px] sm:text-[60px]">{pillar.title}</h2>
+                                    <h2 className="headline text-[40px] sm:text-[56px]">{pillar.title}</h2>
                                     <p className="lede mt-5 max-w-[520px] text-ink-2">{pillar.promise}</p>
                                 </Reveal>
                                 <Reveal delay={120}>
@@ -54,7 +55,7 @@ export default function ServicesPage() {
                                         <Reveal key={s.slug}>
                                             <article
                                                 id={s.slug}
-                                                className="flex h-full scroll-mt-24 flex-col rounded-[28px] bg-card p-7 ring-1 ring-rule sm:p-9"
+                                                className="flex h-full scroll-mt-24 flex-col rounded-[24px] bg-card p-7 ring-1 ring-rule sm:p-9"
                                             >
                                                 <h3 className="font-display text-[30px] font-bold leading-tight tracking-tight">{s.name}</h3>
                                                 <p className="mt-3 text-lg text-ink">{s.promise}</p>
@@ -95,7 +96,7 @@ export default function ServicesPage() {
                                 {pillar.id === 'solutions' && (
                                     <>
                                         <Reveal>
-                                            <article className="relative h-full overflow-hidden rounded-[28px] bg-[#070A1F] p-7 text-white sm:p-9">
+                                            <article className="relative h-full overflow-hidden rounded-[24px] bg-[#070A1F] p-7 text-white sm:p-9">
                                                 <div
                                                     aria-hidden
                                                     className="absolute inset-0 bg-[radial-gradient(60%_80%_at_90%_10%,rgba(45,190,170,0.3),transparent_70%)]"
@@ -120,7 +121,7 @@ export default function ServicesPage() {
                                             </article>
                                         </Reveal>
                                         <Reveal>
-                                            <article className="flex h-full flex-col rounded-[28px] bg-card p-7 ring-1 ring-rule sm:p-9">
+                                            <article className="flex h-full flex-col rounded-[24px] bg-card p-7 ring-1 ring-rule sm:p-9">
                                                 <h3 className="font-display text-[30px] font-bold leading-tight tracking-tight">Twelve ready AI jobs</h3>
                                                 <p className="mt-3 text-lg text-ink">
                                                     Lead callbacks, WhatsApp assistants, booking reminders, review requests, document extraction and more, set
@@ -138,10 +139,23 @@ export default function ServicesPage() {
                     </section>
                 ))}
 
+                {/* Tools (moved from the home page) */}
+                <section className="overflow-hidden bg-[#070A1F] pt-24 text-white sm:pt-32">
+                    <div className="container-content pb-10">
+                        <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">It works with what you already use</h2>
+                        <p className="lede mt-5 max-w-[620px] text-white/70">
+                            Your channels, your CRM and your calendar stay where they are. RYX AI plugs into them.
+                        </p>
+                    </div>
+                    <div className="pb-24 sm:pb-32">
+                        <LogoMarquee />
+                    </div>
+                </section>
+
                 {/* Method */}
                 <section className="bg-[#070A1F] text-white">
-                    <div className="container-content py-24 sm:py-28">
-                        <h2 className="headline max-w-[760px] text-[40px] sm:text-[60px]">How every engagement runs</h2>
+                    <div className="container-content py-24 sm:py-32">
+                        <h2 className="headline max-w-[760px] text-[40px] sm:text-[56px]">How every engagement runs</h2>
                         <ol className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
                             {method.map((m, i) => (
                                 <Reveal as="li" key={m.title} delay={i * 100} className="relative border-t border-white/15 pt-6">

@@ -2,6 +2,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
 import EarlyAccessForm from '@/components/EarlyAccessForm';
+import VoiceDemo from '@/components/visuals/VoiceDemo';
 import { mailto, site } from '@/data/site';
 import { pageMetadata } from '@/lib/metadata';
 
@@ -54,8 +55,8 @@ export default function ContactPage() {
             </ul>
           </div>
 
-          <div id="early-access" className="scroll-mt-24 rounded-[28px] bg-card p-6 sm:p-10">
-            <h2 className="font-display text-3xl font-bold tracking-tight">Ferry early access and enquiries</h2>
+          <div id="early-access" className="scroll-mt-24 rounded-[24px] bg-card p-6 sm:p-10">
+            <h2 className="font-display text-3xl font-bold tracking-tight">Tell us about your business</h2>
             <p className="mt-2 text-lg text-ink-2">
               Ferry early access is open, with pricing on request. Premium is coming soon.
             </p>
@@ -64,6 +65,14 @@ export default function ContactPage() {
             </div>
           </div>
         </section>
+                {/* Live voice demo (moved from the home page) */}
+        <section className="relative overflow-hidden bg-[#070A1F] text-white">
+            <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_50%,rgba(140,156,255,0.25),transparent_70%)]" />
+            <div className="container-content relative py-24 sm:py-32">
+                <VoiceDemo />
+            </div>
+        </section>
+
       </main>
       <Footer />
     </>

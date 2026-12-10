@@ -38,7 +38,7 @@ export default function VoiceDemo() {
   return (
     <div ref={ref} className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
       <div>
-        <h2 className="headline text-[40px] sm:text-[64px]">Call our AI right now</h2>
+        <h2 className="headline text-[40px] sm:text-[56px]">Call our AI right now</h2>
         <p className="lede mt-6 max-w-[520px] text-white/75">
           Ring the RYX AI voice assistant and ask it anything. This is the same AI
           your customers would talk to.
@@ -60,7 +60,7 @@ export default function VoiceDemo() {
         </a>
       </div>
 
-      <div className="glass rounded-[28px] p-5 sm:p-7">
+      <div className="glass rounded-[24px] p-5 sm:p-7">
         <div className="flex h-14 items-center gap-1" aria-hidden>
           {bars.map((h, n) => (
             <span
