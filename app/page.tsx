@@ -22,12 +22,6 @@ const pillarItems: Record<string, string[]> = {
     grow: ['Social media posts, every week', 'Branding your AI follows', 'Ad campaigns on Meta and Google']
 };
 
-const facts = [
-    ['30 days', 'from first call to a live pilot'],
-    ['3 channels', 'website, WhatsApp and phone'],
-    ['Weekly', 'reviews of results and fixes to the AI']
-];
-
 const featured = ['chatbot-crm', 'instant-lead-callback', 'whatsapp-enquiry-assistant', 'booking-reminders', 'document-extraction', 'owner-daily-brief'];
 
 const homeFaq = [
@@ -74,14 +68,6 @@ export default function Home() {
                                     See our services
                                 </Button>
                             </div>
-                            <dl className="hero-in mt-14 grid max-w-[600px] grid-cols-3 gap-6 border-t border-rule pt-6" style={{ animationDelay: '260ms' }}>
-                                {facts.map(([k, v]) => (
-                                    <div key={k}>
-                                        <dt className="font-display text-xl font-semibold tracking-tight sm:text-2xl">{k}</dt>
-                                        <dd className="mt-1 text-sm leading-snug text-ink-3">{v}</dd>
-                                    </div>
-                                ))}
-                            </dl>
                         </div>
                         <div className="hero-in" style={{ animationDelay: '200ms' }}>
                             <BrowserFerry />
