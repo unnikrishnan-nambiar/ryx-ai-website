@@ -27,22 +27,7 @@ training and projects are "quoted after the discovery call" until the
 founders set them. Client stories and quotes are not on the site yet: add
 them only from real, approved material.
 
-## Direction (revised 2026-12-10)
-
-- Professional and light-first: white and paper (#F4F6FB) sections, ink
-  text, one solid accent (signal blue). No gradient text, glow orbs, grids,
-  glass panels, pulsing badges or 3D particle scenes. Dark only for the
-  closing CTA band and the footer.
-- Headlines in Bricolage Grotesque semibold, 34 to 48px for sections,
-  up to 72px in the home hero. Cards are 16px radius with a hairline border.
-- Product visuals (browser mock, dashboard, demo chat) carry the colour.
-- Home is short: hero, four services, dashboard proof, six use cases, how we
-  work, Ferry band, FAQ, CTA. The calculator and video live on /ferry, the
-  voice demo on /contact, integrations on /services.
-- No country positioning. No ₹ prices or +91 numbers printed; Ferry prices
-  are hidden until set in data/ferry.ts. Demo copy uses $ and global names.
-
-## Previous direction (2026-11-15)
+## Direction (revised 2026-11-15)
 
 Feedback on the first redesign: too bland, no animation or 3D, reads like
 "agent builders", no visuals good enough to sell with. So:

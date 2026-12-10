@@ -3,6 +3,7 @@ import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
 import CtaBand from '@/components/CtaBand';
 import { pageMetadata } from '@/lib/metadata';
+import HeroScene from '@/components/three/HeroScene';
 
 export const metadata = pageMetadata(
     '/about',
@@ -33,14 +34,15 @@ export default function AboutPage() {
                 <PageHero
                     title="An AI consultancy for the businesses that run on it"
                     intro="AI is ready. Putting it to work in a real business is the hard part. That is our job: in sales, marketing and operations, tested before customers see it, and improved from every real conversation."
+                    aside={<HeroScene className="mx-auto aspect-square w-full max-w-[460px] [mask-image:radial-gradient(closest-side,#000_75%,transparent)]" />}
                 />
 
                 <section className="container-content py-20 sm:py-28">
-                    <h2 className="headline max-w-[720px] text-[34px] sm:text-[48px]">What we hold ourselves to</h2>
+                    <h2 className="headline max-w-[720px] text-[40px] sm:text-[56px]">What we hold ourselves to</h2>
                     <dl className="mt-12 grid gap-x-12 border-t border-rule md:grid-cols-2">
                         {principles.map((p) => (
                             <div key={p.title} className="border-b border-rule py-8">
-                                <dt className="font-display text-2xl font-semibold tracking-tight">{p.title}</dt>
+                                <dt className="font-display text-3xl font-bold tracking-tight">{p.title}</dt>
                                 <dd className="mt-3 max-w-[500px] text-lg leading-relaxed text-ink-2">{p.body}</dd>
                             </div>
                         ))}

@@ -65,7 +65,7 @@ export default function FerryDemo() {
               aria-pressed={active}
               onClick={() => reset(s.id)}
               className={`min-h-[40px] cursor-pointer rounded-full px-4 text-sm font-semibold transition-colors duration-200 ${
-                active ? 'bg-ink text-white' : 'border border-rule bg-white text-ink-2 hover:border-ink/30 hover:text-ink'
+                active ? 'bg-white text-ink' : 'bg-white/15 text-white hover:bg-white/25'
               }`}
             >
               {s.label}
@@ -74,11 +74,11 @@ export default function FerryDemo() {
         })}
       </div>
 
-      <div className="overflow-hidden rounded-[24px] bg-card text-ink shadow-[0_30px_80px_-30px_rgba(12,16,36,0.35)] ring-1 ring-rule">
+      <div className="overflow-hidden rounded-[24px] bg-card text-ink shadow-[0_30px_80px_-30px_rgba(5,8,30,0.7)]">
         <div className="flex items-center gap-3 border-b border-rule px-5 py-4">
           <span
             aria-hidden
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-night font-display text-sm font-semibold text-white"
+            className="flex h-9 w-9 items-center justify-center rounded-full bg-night font-display text-sm font-bold text-white"
           >
             {scenario.business[0]}
           </span>
@@ -160,7 +160,7 @@ export default function FerryDemo() {
           )}
         </div>
       </div>
-      <p className="mt-3 text-sm text-ink-3">
+      <p className="mt-3 text-sm text-white">
         A scripted demo with sample businesses. Tap a reply, the way your visitors would.
       </p>
     </div>

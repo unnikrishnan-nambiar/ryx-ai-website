@@ -19,10 +19,10 @@ export default function NotFound() {
           intro="The link is broken or the page has moved. The home page and the list of solutions are both still here."
         >
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button href="/">
+            <Button href="/" variant="light">
               Go to the home page
             </Button>
-            <Button href="/solutions" variant="outline">
+            <Button href="/solutions" variant="outline-night">
               Browse solutions
             </Button>
           </div>

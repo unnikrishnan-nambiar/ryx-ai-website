@@ -102,7 +102,7 @@ export default function EarlyAccessForm() {
   if (status === 'sent') {
     return (
       <div role="status" className="grid gap-4">
-        <p className="font-display text-3xl font-semibold tracking-tight">Thanks, we have it.</p>
+        <p className="font-display text-3xl font-bold tracking-tight">Thanks, we have it.</p>
         <p className="text-lg text-ink-2">
           Someone from RYX AI will reply within one working day. If it&apos;s urgent, message us on{' '}
           <a href={site.whatsappUrl} className="font-semibold text-signal-deep underline underline-offset-4">

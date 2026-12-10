@@ -5,7 +5,7 @@ export default function Faq({ items }: { items: { q: string; a: string }[] }) {
       {items.map((item) => (
         <details key={item.q} className="group">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
-            <span className="font-display text-xl font-semibold tracking-tight">{item.q}</span>
+            <span className="font-display text-2xl font-bold tracking-tight">{item.q}</span>
             <svg
               aria-hidden
               width="20"

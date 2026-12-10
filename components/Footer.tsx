@@ -36,7 +36,7 @@ export default function Footer() {
       <div className="container-content py-16">
         <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1.3fr_0.8fr]">
           <div>
-            <Logo tone="light" className="h-7 w-auto" />
+            <Logo className="h-8 w-auto" />
             <p className="mt-5 max-w-[300px] leading-relaxed text-white/70">
               The AI consultancy for growing businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
             </p>
@@ -44,7 +44,7 @@ export default function Footer() {
 
           {columns.map((column) => (
             <div key={column.heading}>
-              <h2 className="text-sm font-semibold text-white/50">{column.heading}</h2>
+              <h2 className="font-display text-lg font-bold">{column.heading}</h2>
               <ul className="mt-4 space-y-1">
                 {column.links.map((link) => (
                   <li key={link.label}>

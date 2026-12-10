@@ -42,7 +42,7 @@ export default function BrowserFerry({ className = '' }: { className?: string })
 
   return (
     <figure ref={ref} className={`w-full ${className}`}>
-      <div className="overflow-hidden rounded-[18px] border border-white/10 bg-[#0f1430] shadow-[0_30px_80px_-30px_rgba(12,16,36,0.35)]">
+      <div className="overflow-hidden rounded-[18px] border border-white/10 bg-[#0f1430] shadow-[0_40px_120px_-30px_rgba(61,90,254,0.55)]">
         {/* Browser chrome */}
         <div className="flex items-center gap-3 border-b border-white/10 bg-white/[0.04] px-4 py-3">
           <span className="flex gap-1.5" aria-hidden>
@@ -57,14 +57,14 @@ export default function BrowserFerry({ className = '' }: { className?: string })
           {/* The sample website */}
           <div className="p-5 sm:p-7" aria-hidden>
             <div className="flex items-center justify-between">
-              <span className="font-display text-lg font-semibold text-[#1d2a24]">Harbour Homes</span>
+              <span className="font-display text-lg font-bold text-[#1d2a24]">Harbour Homes</span>
               <span className="hidden gap-4 text-xs text-[#4b5a52] sm:flex">
                 <span>Buy</span>
                 <span>Rent</span>
                 <span>Projects</span>
               </span>
             </div>
-            <p className="mt-6 max-w-[260px] font-display text-[26px] font-semibold leading-[1.05] tracking-tight text-[#1d2a24] sm:text-[30px]">
+            <p className="mt-6 max-w-[260px] font-display text-[26px] font-bold leading-[1.05] tracking-tight text-[#1d2a24] sm:text-[30px]">
               Homes by the harbour, ready to move in.
             </p>
             <div className="mt-6 grid max-w-[300px] grid-cols-2 gap-3">
@@ -108,7 +108,7 @@ export default function BrowserFerry({ className = '' }: { className?: string })
           </div>
         </div>
       </div>
-      <figcaption className="mt-3 text-sm text-ink-3">Ferry on a sample website. Illustration.</figcaption>
+      <figcaption className="mt-3 text-sm text-white/60">Ferry on a sample website. Illustration.</figcaption>
     </figure>
   );
 }

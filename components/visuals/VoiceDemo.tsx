@@ -38,33 +38,34 @@ export default function VoiceDemo() {
   return (
     <div ref={ref} className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
       <div>
-        <h2 className="headline text-[34px] sm:text-[48px]">Talk to our AI right now</h2>
-        <p className="lede mt-5 max-w-[520px] text-ink-2">
+        <h2 className="headline text-[40px] sm:text-[64px]">Call our AI right now</h2>
+        <p className="lede mt-6 max-w-[520px] text-white/75">
           Ring the RYX AI voice assistant and ask it anything. This is the same AI
           your customers would talk to.
         </p>
         <a
           href={`tel:${site.aiAssistantPhone}`}
-          className="group mt-9 inline-flex min-h-[64px] items-center gap-4 rounded-full bg-ink py-2 pl-2 pr-7 text-white transition-transform hover:-translate-y-0.5 active:scale-[0.98]"
+          className="group mt-9 inline-flex min-h-[64px] items-center gap-4 rounded-full bg-white py-2 pl-2 pr-7 text-ink transition-transform hover:-translate-y-0.5 active:scale-[0.98]"
         >
           <span className="relative flex h-12 w-12 items-center justify-center rounded-full bg-whatsapp text-white">
+            <span className="absolute inset-0 animate-ping rounded-full bg-whatsapp/60" />
             <svg viewBox="0 0 24 24" className="relative h-5 w-5" fill="currentColor" aria-hidden>
               <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" />
             </svg>
           </span>
           <span>
-            <span className="block text-sm text-white/70">Tap to call</span>
-            <span className="block font-display text-xl font-semibold tracking-tight">The RYX AI voice assistant</span>
+            <span className="block text-sm text-ink-2">Tap to call</span>
+            <span className="block font-display text-2xl font-bold tracking-tight">The RYX AI assistant</span>
           </span>
         </a>
       </div>
 
-      <div className="rounded-2xl border border-rule bg-white p-5 shadow-[0_24px_60px_-40px_rgba(12,16,36,0.4)] sm:p-7">
+      <div className="glass rounded-[28px] p-5 sm:p-7">
         <div className="flex h-14 items-center gap-1" aria-hidden>
           {bars.map((h, n) => (
             <span
               key={n}
-              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-signal/70"
+              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-gradient-to-t from-signal to-[#9b5cff]"
               style={{ height: `${h * 100}%`, animationDelay: `${n * 45}ms` }}
             />
           ))}
@@ -75,14 +76,14 @@ export default function VoiceDemo() {
             <p
               key={t.text}
               className={`animate-arrive w-fit max-w-[90%] rounded-2xl px-4 py-3 ${
-                t.who === 'ai' ? 'ms-auto rounded-br-md bg-signal text-white' : 'rounded-bl-md bg-paper'
+                t.who === 'ai' ? 'ms-auto rounded-br-md bg-signal' : 'rounded-bl-md bg-white/10'
               }`}
             >
               {t.text}
             </p>
           ))}
         </div>
-        <p className="mt-6 text-sm text-ink-3">A sample booking call with our voice AI. Illustration.</p>
+        <p className="mt-6 text-sm text-white/60">A sample booking call with our voice AI. Illustration.</p>
       </div>
     </div>
   );

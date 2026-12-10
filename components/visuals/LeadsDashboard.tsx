@@ -52,7 +52,7 @@ export default function LeadsDashboard({ className = '' }: { className?: string 
     <figure ref={ref} className={`w-full ${className}`}>
       <div className="overflow-hidden rounded-[18px] bg-card text-ink shadow-[0_40px_100px_-40px_rgba(12,16,36,0.55)] ring-1 ring-rule">
         <div className="flex items-center justify-between border-b border-rule px-5 py-3.5">
-          <span className="font-display font-semibold">Ferry dashboard</span>
+          <span className="font-display font-bold">Ferry dashboard</span>
           <span className="rounded-full bg-paper px-3 py-1 text-xs text-ink-2">This week</span>
         </div>
         <dl className="grid grid-cols-3 divide-x divide-rule border-b border-rule">
@@ -63,7 +63,7 @@ export default function LeadsDashboard({ className = '' }: { className?: string 
           ].map(([k, v]) => (
             <div key={k as string} className="px-4 py-4 sm:px-5">
               <dt className="text-xs text-ink-3 sm:text-sm">{k}</dt>
-              <dd className="tnum mt-1 font-display text-2xl font-semibold tracking-tight sm:text-3xl">{v}</dd>
+              <dd className="tnum mt-1 font-display text-2xl font-bold tracking-tight sm:text-3xl">{v}</dd>
             </div>
           ))}
         </dl>
