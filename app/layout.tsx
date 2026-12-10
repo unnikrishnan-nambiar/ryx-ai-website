@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import { Bricolage_Grotesque, Hanken_Grotesk } from 'next/font/google';
 import './globals.css';
 import { site } from '@/data/site';
@@ -84,6 +85,13 @@ export default function RootLayout({
         </a>
         <JsonLd data={organizationLd} />
         {children}
+        {/* RYX chat widget, same embed as the previous ryxai.in site. */}
+        <Script
+          src="https://35-243-214-78.sslip.io/static/embed.js"
+          data-api="https://35-243-214-78.sslip.io"
+          data-tenant="ryxai"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
