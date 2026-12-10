@@ -102,7 +102,7 @@ export default function EarlyAccessForm() {
   if (status === 'sent') {
     return (
       <div role="status" className="grid gap-4">
-        <p className="font-display text-3xl font-bold tracking-tight">Thanks, we have it.</p>
+        <p className="font-display text-3xl font-semibold tracking-tight">Thanks, we have it.</p>
         <p className="text-lg text-ink-2">
           Someone from RYX AI will reply within one working day. If it&apos;s urgent, message us on{' '}
           <a href={site.whatsappUrl} className="font-semibold text-signal-deep underline underline-offset-4">
@@ -162,7 +162,7 @@ export default function EarlyAccessForm() {
           </label>
           <label className={label}>
             Phone or WhatsApp (required)
-            <input name="phone" type="tel" required autoComplete="tel" className={field} placeholder="+91" />
+            <input name="phone" type="tel" required autoComplete="tel" className={field} placeholder="With country code" />
           </label>
         </div>
         <label className={label}>

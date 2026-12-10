@@ -39,10 +39,10 @@ export const demoScenarios: DemoScenario[] = [
       },
       buy: {
         say: [
-          'We have three 2-bedroom apartments ready to move into, from ₹68 lakh to ₹82 lakh.',
+          'We have three 2-bedroom apartments ready to move into, from $680,000 to $820,000.',
           'Here is the floor plan for the most popular one.',
         ],
-        show: 'Floor plan, 2 BHK, 1,120 sq ft',
+        show: 'Floor plan, 2-bed, 1,120 sq ft',
         options: [
           { label: 'Is there a loan tie-up?', to: 'loan' },
           { label: 'Book a site visit', to: 'visit' },
@@ -50,7 +50,7 @@ export const demoScenarios: DemoScenario[] = [
       },
       metro: {
         say: [
-          'Lakeview Residency is a 6-minute walk from the metro. 2 and 3-bedroom units are open, starting at ₹74 lakh.',
+          'Lakeview Residency is a 6-minute walk from the metro. 2 and 3-bedroom units are open, starting at $740,000.',
         ],
         options: [
           { label: 'Show me the 2-bedroom', to: 'buy' },
@@ -92,7 +92,7 @@ export const demoScenarios: DemoScenario[] = [
       },
       braces: {
         say: [
-          'Metal braces start at ₹35,000 and clear aligners at ₹90,000. Both include the first consultation and X-ray.',
+          'Metal braces start at $3,500 and clear aligners at $5,000. Both include the first consultation and X-ray.',
           'This page from our brochure compares them.',
         ],
         show: 'Brochure page, braces vs aligners',
@@ -113,7 +113,7 @@ export const demoScenarios: DemoScenario[] = [
         options: [{ label: 'Yes, book it', to: 'visit' }],
       },
       emi: {
-        say: ['Yes. Treatments above ₹30,000 can be paid over 6 or 12 months at no extra cost.'],
+        say: ['Yes. Treatments above $3,000 can be paid over 6 or 12 months at no extra cost.'],
         options: [{ label: 'Book a consultation', to: 'visit' }],
       },
       visit: { say: ['Sure. Which time suits you?'], options: slots() },
@@ -148,7 +148,7 @@ export const demoScenarios: DemoScenario[] = [
         ],
       },
       fees: {
-        say: ['The course fee is ₹48,000. You can pay in three instalments, and early enrolment gets ₹4,000 off.'],
+        say: ['The course fee is $4,800. You can pay in three instalments, and early enrolment gets $400 off.'],
         options: [
           { label: 'Do you help with placements?', to: 'placement' },
           { label: 'Talk to a counsellor', to: 'visit' },

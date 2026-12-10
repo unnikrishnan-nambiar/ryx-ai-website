@@ -54,7 +54,7 @@ export default function NightLog() {
               className="absolute -left-[31px] top-1.5 h-2.5 w-2.5 rounded-full bg-dawn ring-4 ring-night sm:-left-[37px]"
             />
             <p className="tnum flex flex-wrap items-baseline gap-x-3 text-sm">
-              <time className="font-display text-lg font-bold text-dawn">{e.time}</time>
+              <time className="font-display text-lg font-semibold text-dawn">{e.time}</time>
               <span className="text-white/70">{e.channel}</span>
             </p>
             <p className="mt-1 text-[17px] leading-snug text-white">{e.event}</p>

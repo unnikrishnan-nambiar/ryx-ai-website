@@ -17,9 +17,8 @@ const columns = [
     heading: 'Talk to us',
     links: [
       { label: site.email, href: `mailto:${site.email}` },
-      { label: site.phoneDisplay, href: `tel:${site.phone}` },
       { label: 'WhatsApp', href: site.whatsappUrl },
-      { label: `Call our AI assistant: ${site.aiAssistantPhoneDisplay}`, href: `tel:${site.aiAssistantPhone}` },
+      { label: 'Call our AI assistant', href: `tel:${site.aiAssistantPhone}` },
     ],
   },
   {
@@ -37,7 +36,7 @@ export default function Footer() {
       <div className="container-content py-16">
         <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1.3fr_0.8fr]">
           <div>
-            <Logo className="h-8 w-auto" />
+            <Logo tone="light" className="h-7 w-auto" />
             <p className="mt-5 max-w-[300px] leading-relaxed text-white/70">
               The AI consultancy for growing businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
             </p>
@@ -45,7 +44,7 @@ export default function Footer() {
 
           {columns.map((column) => (
             <div key={column.heading}>
-              <h2 className="font-display text-lg font-bold">{column.heading}</h2>
+              <h2 className="text-sm font-semibold text-white/50">{column.heading}</h2>
               <ul className="mt-4 space-y-1">
                 {column.links.map((link) => (
                   <li key={link.label}>

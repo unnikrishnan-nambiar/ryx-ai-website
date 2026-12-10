@@ -44,7 +44,7 @@ export default function UseCaseExplorer() {
               <p className="text-sm text-ink-3">
                 {u.category}, on {u.channels.join(' and ')}
               </p>
-              <h2 className="mt-2 font-display text-3xl font-bold tracking-tight transition-colors group-hover:text-signal-deep">
+              <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight transition-colors group-hover:text-signal-deep">
                 {u.title}
               </h2>
               <p className="mt-2 text-lg leading-relaxed text-ink-2">{u.benefit}</p>

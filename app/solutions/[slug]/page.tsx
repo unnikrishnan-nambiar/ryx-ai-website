@@ -44,15 +44,15 @@ export default async function UseCasePage({ params }: Props) {
           title={u.title}
           intro={u.tagline}
           aside={
-            <div className="rounded-[28px] border border-white/10 bg-white/[0.05] p-3 shadow-[0_40px_100px_-40px_rgba(61,90,254,0.7)] backdrop-blur">
-              <div className="rounded-[20px] bg-card p-4 sm:p-5">
+            <div className="rounded-2xl border border-rule bg-paper p-3">
+              <div className="rounded-xl bg-white p-4 sm:p-5">
                 <SolutionScene name={scene.name} steps={scene.steps} />
               </div>
             </div>
           }
         >
-          <nav aria-label="Breadcrumb" className="order-first mb-8 text-white/75">
-            <Link href="/solutions" className="underline underline-offset-4 hover:text-white">
+          <nav aria-label="Breadcrumb" className="order-first mb-8 text-ink-3">
+            <Link href="/solutions" className="underline underline-offset-4 hover:text-ink">
               Solutions
             </Link>
             <span aria-hidden className="px-2">
@@ -61,11 +61,11 @@ export default async function UseCasePage({ params }: Props) {
             <span aria-current="page">{u.title}</span>
           </nav>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button href="/contact" variant="light">
+            <Button href="/contact">
               Book a discovery call
             </Button>
             {isFerry && (
-              <Button href="/ferry" variant="outline-night">
+              <Button href="/ferry" variant="outline">
                 See Ferry
               </Button>
             )}
@@ -75,20 +75,20 @@ export default async function UseCasePage({ params }: Props) {
         <section className="container-content grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.5fr_1fr] lg:gap-20">
           <div className="space-y-12">
             <div>
-              <h2 className="font-display text-3xl font-bold tracking-tight">The problem</h2>
+              <h2 className="font-display text-2xl font-semibold tracking-tight">The problem</h2>
               <p className="lede mt-3 max-w-[640px] text-ink-2">{u.problem}</p>
             </div>
             <div>
-              <h2 className="font-display text-3xl font-bold tracking-tight">What the AI does</h2>
+              <h2 className="font-display text-2xl font-semibold tracking-tight">What the AI does</h2>
               <p className="lede mt-3 max-w-[640px] text-ink-2">{u.solution}</p>
             </div>
             <div className="border-l-4 border-signal pl-6">
-              <h2 className="font-display text-3xl font-bold tracking-tight">What changes</h2>
-              <p className="mt-3 max-w-[640px] font-display text-2xl font-bold leading-snug tracking-tight text-signal-deep sm:text-3xl">
+              <h2 className="font-display text-2xl font-semibold tracking-tight">What changes</h2>
+              <p className="mt-3 max-w-[640px] font-display text-2xl font-semibold leading-snug tracking-tight text-signal-deep sm:text-3xl">
                 {u.benefit}
               </p>
             </div>
-            <div className="rounded-[24px] bg-card p-6 sm:p-8">
+            <div className="rounded-2xl bg-paper p-6 sm:p-8">
               <h2 className="font-semibold text-ink-3">An example</h2>
               <p className="mt-2 max-w-[640px] text-lg leading-relaxed text-ink">{u.example}</p>
             </div>
@@ -122,12 +122,12 @@ export default async function UseCasePage({ params }: Props) {
 
         <section className="border-t border-rule">
           <div className="container-content py-16 sm:py-20">
-            <h2 className="font-display text-3xl font-bold tracking-tight">Agents that work well alongside it</h2>
+            <h2 className="font-display text-2xl font-semibold tracking-tight">Agents that work well alongside it</h2>
             <ul className="mt-6 grid gap-x-10 border-t border-rule md:grid-cols-3">
               {more.map((r) => (
                 <li key={r.slug} className="border-b border-rule">
                   <Link href={`/solutions/${r.slug}`} className="group block py-6">
-                    <h3 className="font-display text-2xl font-bold tracking-tight transition-colors group-hover:text-signal-deep">
+                    <h3 className="font-display text-2xl font-semibold tracking-tight transition-colors group-hover:text-signal-deep">
                       {r.title}
                     </h3>
                     <p className="mt-1 text-ink-2">{r.tagline}</p>

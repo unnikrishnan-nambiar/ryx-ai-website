@@ -22,13 +22,12 @@
 - [About](https://ryxai.in/about/): who we are and how we work
 - [Contact](https://ryxai.in/contact/): book a 30-minute call or request Ferry early access
 
-## Ferry pricing (monthly, INR)
+## Ferry plans
 
-- Starter: from ₹2,000 per month, early access open
-- Premium: ₹5,000 per month, coming soon
+- Starter: early access open, pricing on request
+- Premium: coming soon
 
 ## Contact
 
 - Email: hello@ryxai.in
-- Phone and WhatsApp: +91 96057 99089
-- Call the RYX AI voice agent: +91 80 3133 9977
+- WhatsApp: https://ryxai.in/contact/

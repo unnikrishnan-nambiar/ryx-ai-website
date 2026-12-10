@@ -9,11 +9,11 @@ export const site = {
   tagline: 'AI that works for your business.',
   email: 'hello@ryxai.in',
   phone,
-  phoneDisplay: '+91 96057 99089',
+  // Phone numbers are linked but not printed on the site, so the site
+  // doesn't read as tied to one country (2026-12-10).
   // The RYX AI voice assistant line from the sales deck — callers talk to
   // the AI agent itself, so it doubles as a live demo.
   aiAssistantPhone: '+918031339977',
-  aiAssistantPhoneDisplay: '+91 80 3133 9977',
   whatsappUrl: `https://wa.me/${phone.replace('+', '')}?text=${whatsappText}`,
   linkedinUrl: 'https://linkedin.com/company/ryxai',
   instagramUrl: 'https://www.instagram.com/ryxai.in/',

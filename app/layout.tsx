@@ -65,7 +65,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-IN" className={`${hanken.variable} ${bricolage.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${hanken.variable} ${bricolage.variable}`} suppressHydrationWarning>
       <head>
         {/* Marks the page ready for scroll-reveal motion before first paint. */}
         <script

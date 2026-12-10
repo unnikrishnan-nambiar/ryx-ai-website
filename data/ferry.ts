@@ -67,6 +67,11 @@ export const ferryAnalytics = [
   },
 ];
 
+// Ferry prices are hidden while the founders pick a currency for a global
+// audience (2026-12-10). Put an amount in `price` (for example '$29') and
+// every price on the site shows it again.
+export const ferryPriceNote = 'Early-access pricing on request';
+
 export type Plan = {
   name: string;
   price: string;
@@ -79,7 +84,7 @@ export type Plan = {
 export const ferryPlans: Plan[] = [
   {
     name: 'Ferry Starter',
-    price: '₹2,000',
+    price: '',
     priceNote: 'per month, starting from',
     status: 'early-access',
     summary: 'One website agent with everything you need to turn visitors into booked meetings.',
@@ -94,7 +99,7 @@ export const ferryPlans: Plan[] = [
   },
   {
     name: 'Ferry Premium',
-    price: '₹5,000',
+    price: '',
     priceNote: 'per month',
     status: 'coming-soon',
     summary: 'Everything in Starter, plus deeper engagement and growth tools.',
@@ -123,6 +128,6 @@ export const ferryFaq = [
   },
   {
     q: 'How does early access work?',
-    a: "Tell us about your business and website. We'll set you up, confirm your plan and walk you through onboarding. Prices exclude applicable taxes.",
+    a: "Tell us about your business and website. We'll set you up, confirm your plan and price, and walk you through onboarding.",
   },
 ];

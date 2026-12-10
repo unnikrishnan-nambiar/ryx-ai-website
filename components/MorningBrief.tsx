@@ -8,7 +8,7 @@ const lines = [
   ['Bookings today', '14'],
   ['No-shows yesterday', '1'],
   ['New Google reviews', '2, both 5★'],
-  ['Payments pending', '₹18,500'],
+  ['Payments pending', '$1,850'],
 ];
 
 export default function MorningBrief() {
