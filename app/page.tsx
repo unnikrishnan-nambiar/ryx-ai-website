@@ -53,11 +53,11 @@ export default function Home() {
                                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-whatsapp" />
                                 <span className="relative inline-flex h-2 w-2 rounded-full bg-whatsapp" />
                             </span>
-                            An AI consultancy from India. We train, we build, we deliver.
+                            An AI consultancy. We train, we build, we deliver.
                         </p>
                         <h1 className="hero-in headline mt-7 max-w-[880px] text-[48px] sm:text-[80px] lg:text-[96px]" style={{ animationDelay: '180ms' }}>
                             <span className="block">The AI consultancy</span>{' '}
-                            <span className="text-brand-gradient block pb-2">for Indian businesses.</span>
+                            <span className="text-brand-gradient block pb-2">for growing businesses.</span>
                         </h1>
                         <p className="hero-in lede mt-7 max-w-[580px] text-white/80" style={{ animationDelay: '320ms' }}>
                             We train your people on AI, build AI for your sales, marketing and operations, and offer ready AI solutions like Ferry.

@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/metadata';
 export const metadata = pageMetadata(
   '/contact',
   'Contact - RYX AI',
-  'Book a free discovery call with RYX AI, the AI consultancy for Indian businesses, or request early access to Ferry.'
+  'Book a free discovery call with RYX AI, the AI consultancy for growing businesses, or request early access to Ferry.'
 );
 
 const channels = [

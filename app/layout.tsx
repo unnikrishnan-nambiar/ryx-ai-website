@@ -18,9 +18,9 @@ const bricolage = Bricolage_Grotesque({
   variable: '--font-display',
 });
 
-const defaultTitle = 'RYX AI - The AI consultancy for Indian businesses';
+const defaultTitle = 'RYX AI - The AI consultancy for growing businesses';
 const defaultDescription =
-  'RYX AI is an AI consultancy in India. We find where AI pays off in your business, pilot it in 30 days, then build and run it across sales, marketing and operations. Makers of Ferry.';
+  'RYX AI is an AI consultancy. We find where AI pays off in your business, pilot it in 30 days, then build and run it across sales, marketing and operations. Makers of Ferry.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),
@@ -34,7 +34,8 @@ export const metadata: Metadata = {
     'voice AI',
     'website sales agent',
     'Ferry',
-    'AI for business India',
+    'AI for business',
+    'AI consultancy',
   ],
   alternates: { canonical: '/' },
   openGraph: {

@@ -5,7 +5,7 @@ const sources = ['LinkedIn', 'Google Maps', 'Company sites'];
 const prospects = [
   { name: 'Anil K.', role: 'Ops Head · Apex Metals', color: '#7C5CFF', tag: 'Hot', fill: C.greenLight, text: C.green },
   { name: 'Sara M.', role: 'COO · Nova Plastics', color: '#0EA5A4', tag: 'Warm', fill: C.amberLight, text: C.amber },
-  { name: 'Vikram R.', role: 'Plant Mgr · Kerala Tools', color: '#F08A24', tag: 'Later', fill: C.soft, text: C.muted },
+  { name: 'Vikram R.', role: 'Plant Mgr · Apex Tools', color: '#F08A24', tag: 'Later', fill: C.soft, text: C.muted },
 ];
 const CARD_Y = [26, 96, 166];
 

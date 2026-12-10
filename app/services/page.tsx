@@ -12,7 +12,7 @@ import { pageMetadata } from '@/lib/metadata';
 export const metadata = pageMetadata(
     '/services',
     'Services - RYX AI consultancy',
-    'AI opportunity audits, 30-day AI pilots, build-and-run AI and team training for Indian businesses. Start with a free discovery call.'
+    'AI opportunity audits, 30-day AI pilots, build-and-run AI and team training for growing businesses. Start with a free discovery call.'
 );
 
 export default function ServicesPage() {
@@ -22,7 +22,7 @@ export default function ServicesPage() {
             <main id="main">
                 <PageHero
                     title="We train, we build, we deliver AI"
-                    intro="Four ways RYX AI works with Indian businesses. Most start with a free discovery call, then training, an audit or a pilot, and only take the next step once the last one has paid off."
+                    intro="Four ways RYX AI works with growing businesses. Most start with a free discovery call, then training, an audit or a pilot, and only take the next step once the last one has paid off."
                 >
                     <div className="mt-9 flex flex-wrap gap-3">
                         <Button href="/contact?interest=discovery#early-access" variant="light">

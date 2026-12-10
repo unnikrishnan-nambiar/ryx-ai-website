@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 // through on a loop while on screen. A sample business, labelled as such.
 const script = [
   { from: 'agent', text: 'Hi, looking for a 2 or 3 BHK? I can share what’s available this week.' },
-  { from: 'visitor', text: '2 BHK near Kakkanad, under ₹70 lakh?' },
+  { from: 'visitor', text: '2 BHK near the waterfront, under ₹70 lakh?' },
   { from: 'agent', text: 'Three match. Skyline Residency 2 BHK, ₹64 L, ready to move. Want photos and a site visit?' },
   { from: 'visitor', text: 'Yes, Saturday morning' },
   { from: 'agent', text: 'Booked: Saturday 10:30 AM. I’ve sent the details to your WhatsApp.' },
@@ -65,7 +65,7 @@ export default function BrowserFerry({ className = '' }: { className?: string })
               </span>
             </div>
             <p className="mt-6 max-w-[260px] font-display text-[26px] font-bold leading-[1.05] tracking-tight text-[#1d2a24] sm:text-[30px]">
-              Homes in Kochi, ready to move in.
+              Homes by the harbour, ready to move in.
             </p>
             <div className="mt-6 grid max-w-[300px] grid-cols-2 gap-3">
               {[

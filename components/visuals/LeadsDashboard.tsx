@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 const week = [18, 26, 22, 34, 31, 42, 48];
 const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const leads = [
-  { name: 'Anjali M.', want: '2 BHK, Kakkanad', source: 'Website', tag: 'Hot', tone: 'bg-[#E3F5EB] text-[#1B6E45]' },
+  { name: 'Anjali M.', want: '2 BHK, Waterfront', source: 'Website', tag: 'Hot', tone: 'bg-[#E3F5EB] text-[#1B6E45]' },
   { name: 'Rahul P.', want: 'Site visit, Sat', source: 'WhatsApp', tag: 'Booked', tone: 'bg-signal-soft text-signal-deep' },
   { name: 'Fathima S.', want: '3 BHK, under ₹1 Cr', source: 'Website', tag: 'Warm', tone: 'bg-gold-soft text-gold-deep' },
   { name: 'Vivek R.', want: 'Rental, Edappally', source: 'Phone', tag: 'Later', tone: 'bg-paper text-ink-3' },

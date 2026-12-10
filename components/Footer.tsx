@@ -39,7 +39,7 @@ export default function Footer() {
           <div>
             <Logo className="h-8 w-auto" />
             <p className="mt-5 max-w-[300px] leading-relaxed text-white/70">
-              The AI consultancy for Indian businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
+              The AI consultancy for growing businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
             </p>
           </div>
 
