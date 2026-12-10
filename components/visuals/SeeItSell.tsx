@@ -5,7 +5,7 @@ function Bubble({ from, children }: { from: 'visitor' | 'agent'; children: React
   return (
     <p
       className={`w-fit max-w-[88%] rounded-2xl px-4 py-2.5 text-[15px] leading-snug ${
-        from === 'visitor' ? 'ms-auto rounded-br-md bg-signal text-white' : 'rounded-bl-md bg-paper text-ink'
+        from === 'visitor' ? 'ms-auto rounded-br-md bg-ferry text-white' : 'rounded-bl-md bg-paper text-ink'
       }`}
     >
       {children}
@@ -60,7 +60,7 @@ export default function SeeItSell() {
             <li
               key={s.date}
               className={`rounded-xl border px-2 py-2.5 text-center ${
-                s.picked ? 'border-signal bg-signal text-white' : 'border-rule text-ink'
+                s.picked ? 'border-ferry bg-ferry text-white' : 'border-rule text-ink'
               }`}
             >
               <span className={`block text-xs ${s.picked ? 'text-white/80' : 'text-ink-3'}`}>{s.day}</span>

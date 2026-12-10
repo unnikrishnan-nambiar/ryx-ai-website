@@ -98,7 +98,7 @@ export default function ServicesPage() {
                                             <article className="relative h-full overflow-hidden rounded-[28px] bg-[#070A1F] p-7 text-white sm:p-9">
                                                 <div
                                                     aria-hidden
-                                                    className="absolute inset-0 bg-[radial-gradient(60%_80%_at_90%_10%,rgba(214,168,78,0.3),transparent_70%)]"
+                                                    className="absolute inset-0 bg-[radial-gradient(60%_80%_at_90%_10%,rgba(45,190,170,0.3),transparent_70%)]"
                                                 />
                                                 <div className="relative">
                                                     <h3 className="font-display text-[30px] font-bold leading-tight tracking-tight">

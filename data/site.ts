@@ -1,6 +1,6 @@
 // Site-wide, easy-to-edit config: contact details, links and nav.
 
-const phone = '+919605799089';
+const phone = '+918639657480';
 const whatsappText = encodeURIComponent("Hi RYX AI, I'd like to talk about AI for my business.");
 
 export const site = {

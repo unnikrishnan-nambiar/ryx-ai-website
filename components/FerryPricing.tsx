@@ -10,12 +10,12 @@ export default function FerryPricing() {
           <div
             key={plan.name}
             className={`flex flex-col rounded-[28px] p-7 sm:p-10 ${
-              soon ? 'border border-ink/20 text-ink' : 'bg-night text-white'
+              soon ? 'border border-ink/20 text-ink' : 'bg-ferry-deep text-white'
             }`}
           >
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <h3 className="font-display text-3xl font-bold tracking-tight">{plan.name}</h3>
-              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-dawn'}`}>
+              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-ferry-light'}`}>
                 {soon ? 'Coming soon' : 'Early access open'}
               </p>
             </div>

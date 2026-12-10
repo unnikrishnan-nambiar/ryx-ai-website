@@ -40,13 +40,13 @@ export default function FerryPage() {
                 {/* Hero: the product, working */}
                 <section className="relative -mt-[68px] overflow-hidden bg-[#070A1F] pt-[68px] text-white">
                     <div aria-hidden className="pointer-events-none absolute inset-0">
-                        <div className="absolute inset-0 bg-[radial-gradient(50%_60%_at_20%_35%,rgba(214,168,78,0.22),transparent_70%),radial-gradient(50%_60%_at_85%_60%,rgba(61,90,254,0.35),transparent_70%)]" />
+                        <div className="absolute inset-0 bg-[radial-gradient(50%_60%_at_20%_35%,rgba(45,190,170,0.22),transparent_70%),radial-gradient(50%_60%_at_85%_60%,rgba(61,90,254,0.35),transparent_70%)]" />
                         <div className="grid-night absolute inset-0 [mask-image:radial-gradient(70%_70%_at_50%_40%,#000,transparent)]" />
                     </div>
                     <div className="container-content relative grid items-center gap-14 pb-12 pt-14 sm:pt-20 lg:grid-cols-[1.1fr_1fr] lg:pb-14">
                         <div className="hero-in">
-                            <p className="text-lg font-semibold text-gold">AI sales and marketing agent · Early access</p>
-                            <h1 className="headline mt-3 bg-gradient-to-br from-[#fff3d6] via-gold to-[#a8782a] bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px] lg:text-[180px]">
+                            <p className="text-lg font-semibold text-ferry-light">AI sales and marketing agent · Early access</p>
+                            <h1 className="headline mt-3 bg-gradient-to-br from-[#e9fffb] via-ferry-light to-[#1f8f82] bg-clip-text pb-3 text-[96px] text-transparent sm:text-[150px] lg:text-[180px]">
                                 Ferry
                             </h1>
                             <p className="mt-4 max-w-[560px] text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
@@ -79,7 +79,7 @@ export default function FerryPage() {
                                 ['Booking', 'Your calendar, in the chat']
                             ].map(([k, v]) => (
                                 <div key={k} className="bg-[#0b1030] px-6 py-5">
-                                    <dt className="text-sm font-semibold uppercase tracking-[0.12em] text-gold">{k}</dt>
+                                    <dt className="text-sm font-semibold uppercase tracking-[0.12em] text-ferry-light">{k}</dt>
                                     <dd className="mt-1.5 text-lg font-semibold">{v}</dd>
                                 </div>
                             ))}
@@ -188,7 +188,7 @@ export default function FerryPage() {
                 </section>
 
                 {/* Analytics */}
-                <section className="bg-signal text-white">
+                <section className="bg-ferry-deep text-white">
                     <div className="container-content py-24 sm:py-28">
                         <h2 className="headline max-w-[820px] text-[40px] sm:text-[56px]">See how your agent and your website are doing, in one place</h2>
                         <div className="mt-14 grid items-start gap-14 lg:grid-cols-[1fr_1.2fr]">
