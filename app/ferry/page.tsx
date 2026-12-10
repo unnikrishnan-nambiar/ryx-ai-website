@@ -4,6 +4,7 @@ import CtaBand from '@/components/CtaBand';
 import Faq from '@/components/Faq';
 import FerryDemo from '@/components/FerryDemo';
 import FerryPricing from '@/components/FerryPricing';
+import FerryProductSheet, { DownloadIcon, productSheet } from '@/components/FerryProductSheet';
 import JsonLd from '@/components/JsonLd';
 import Button from '@/components/ui/Button';
 import BrowserFerry from '@/components/visuals/BrowserFerry';
@@ -66,6 +67,14 @@ export default function FerryPage() {
                                 </Button>
                             </div>
                             <p className="mt-5 text-white/80">Early-access pricing on request. Live in minutes.</p>
+                            <a
+                                href={productSheet.href}
+                                download={productSheet.fileName}
+                                className="mt-3 inline-flex items-center gap-2 text-[15px] font-semibold text-white underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-white"
+                            >
+                                <DownloadIcon />
+                                Download the product sheet (PDF)
+                            </a>
                         </div>
                         <div className="hero-in flex lg:justify-end" style={{ animationDelay: '200ms' }}>
                             <FerryDemo />
@@ -231,6 +240,9 @@ export default function FerryPage() {
                         </div>
                     </div>
                 </section>
+
+                {/* Product sheet download */}
+                <FerryProductSheet />
 
                 {/* FAQ */}
                 <section className="border-t border-rule">
