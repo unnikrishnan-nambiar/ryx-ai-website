@@ -13,7 +13,7 @@ const lines = [
 
 export default function MorningBrief() {
   return (
-    <figure className="flex flex-col items-center">
+    <figure className="flex w-full flex-col items-center">
       <PhoneFrame title="RYX AI daily brief">
         <p className="mx-auto mb-3 w-fit rounded-md bg-[#d9f2ff] px-2 py-0.5 text-[11px] text-[#4b5a63]">TODAY</p>
         <div className="max-w-[92%] rounded-xl rounded-tl-sm bg-white p-3 text-[13px] leading-snug text-[#111b21] shadow-sm">

@@ -157,7 +157,7 @@ export default function Home() {
                 {/* The night, then the morning brief */}
                 <section className="relative overflow-hidden text-white">
                     <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,#070A1F_0%,#151a4a_45%,#5b3f86_75%,#c9835a_100%)]" />
-                    <div className="container-content relative grid items-center gap-16 py-24 sm:py-32 lg:grid-cols-[1.1fr_1fr]">
+                    <div className="container-content relative grid grid-cols-[minmax(0,1fr)] items-center gap-16 py-24 sm:py-32 lg:grid-cols-[1.1fr_1fr]">
                         <div>
                             <Reveal>
                                 <h2 className="headline max-w-[640px] text-[40px] sm:text-[56px]">You close at 7. Your customers don’t.</h2>
@@ -170,7 +170,7 @@ export default function Home() {
                             </div>
                         </div>
                         <Reveal delay={200} className="flex justify-center lg:justify-end">
-                            <div className="animate-float-slow [&_figcaption]:text-white/80">
+                            <div className="w-full max-w-[300px] animate-float-slow [&_figcaption]:text-white/80">
                                 <MorningBrief />
                             </div>
                         </Reveal>
