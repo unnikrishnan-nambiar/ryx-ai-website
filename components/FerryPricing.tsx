@@ -1,5 +1,5 @@
 import Button from './ui/Button';
-import { ferryPlans } from '@/data/ferry';
+import { ferryPlans, ferryPriceNote } from '@/data/ferry';
 
 export default function FerryPricing() {
   return (
@@ -9,23 +9,27 @@ export default function FerryPricing() {
         return (
           <div
             key={plan.name}
-            className={`flex flex-col rounded-[28px] p-7 sm:p-10 ${
+            className={`flex flex-col rounded-[24px] p-7 sm:p-10 ${
               soon ? 'border border-ink/20 text-ink' : 'bg-night text-white'
             }`}
           >
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <h3 className="font-display text-3xl font-bold tracking-tight">{plan.name}</h3>
-              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-dawn'}`}>
+              <p className={`font-semibold ${soon ? 'text-ink-3' : 'text-ember-light'}`}>
                 {soon ? 'Coming soon' : 'Early access open'}
               </p>
             </div>
             <p className={`mt-3 text-lg ${soon ? 'text-ink-2' : 'text-white/80'}`}>{plan.summary}</p>
 
-            <p className="mt-8 flex flex-wrap items-baseline gap-x-2">
-              {!soon && <span>from</span>}
-              <span className="tnum font-display text-7xl font-bold tracking-[-0.04em]">{plan.price}</span>
-              <span>a month</span>
-            </p>
+            {plan.price ? (
+              <p className="mt-8 flex flex-wrap items-baseline gap-x-2">
+                {!soon && <span>from</span>}
+                <span className="tnum font-display text-7xl font-bold tracking-[-0.04em]">{plan.price}</span>
+                <span>a month</span>
+              </p>
+            ) : (
+              <p className="mt-8 font-display text-3xl font-bold tracking-tight">{soon ? 'Join the waitlist' : ferryPriceNote}</p>
+            )}
 
             <ul className={`mt-8 space-y-2.5 text-lg ${soon ? 'text-ink-2' : 'text-white/85'}`}>
               {plan.features.map((f) => (

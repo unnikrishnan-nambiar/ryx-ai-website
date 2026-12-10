@@ -1,6 +1,6 @@
 # RYX AI
 
-> RYX AI (Tigrid Technologies Private Limited) is an AI consultancy in India. It trains teams on AI, builds AI for sales, marketing and operations, offers ready AI solutions, and runs social media, branding and campaigns on autopilot. Its product, Ferry, is an AI sales agent for websites that builds itself from the company's own website, answers visitors, qualifies leads and books meetings. Ferry is launching soon, with early access open.
+> RYX AI (Tigrid Technologies Private Limited) is an AI consultancy. It trains teams on AI, builds AI for sales, marketing and operations, offers ready AI solutions, and runs social media, branding and campaigns on autopilot. Its product, Ferry by RYX AI, is an AI sales and marketing agent that turns any website (including Shopify stores) into a sales agent: it learns from the site, PDFs, Word files and decks, answers visitors, shows products, qualifies leads and books meetings in the chat. It goes live in minutes. Ferry is launching soon, with early access open.
 
 ## Key pages
 
@@ -22,13 +22,12 @@
 - [About](https://ryxai.in/about/): who we are and how we work
 - [Contact](https://ryxai.in/contact/): book a 30-minute call or request Ferry early access
 
-## Ferry pricing (monthly, INR)
+## Ferry plans
 
-- Starter: from ₹2,000 per month, early access open
-- Premium: ₹5,000 per month, coming soon
+- Starter: early access open, pricing on request
+- Premium: coming soon
 
 ## Contact
 
 - Email: hello@ryxai.in
-- Phone and WhatsApp: +91 96057 99089
-- Call the RYX AI voice agent: +91 80 3133 9977
+- WhatsApp: https://ryxai.in/contact/

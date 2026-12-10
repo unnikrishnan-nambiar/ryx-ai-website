@@ -8,9 +8,9 @@ const emails = [
 ];
 
 const rows = [
-  { item: 'Pipe 2 in', a: '₹420', b: '₹395', best: 'b' },
-  { item: 'Pipe 4 in', a: '₹780', b: '₹810', best: 'a' },
-  { item: 'Elbow', a: '₹65', b: '₹58', best: 'b' },
+  { item: 'Pipe 2 in', a: '$4.20', b: '$3.95', best: 'b' },
+  { item: 'Pipe 4 in', a: '$7.80', b: '$8.10', best: 'a' },
+  { item: 'Elbow', a: '$0.65', b: '$0.58', best: 'b' },
 ];
 
 export default function WorkflowAnimation({ step }: { step: number }) {

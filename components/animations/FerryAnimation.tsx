@@ -70,7 +70,7 @@ export default function FerryAnimation({ step }: { step: number }) {
         <Show on={step >= 2} dy={6}>
           <rect x={158} y={200} width={142} height={22} rx={6} fill="#fff" stroke={C.line} />
           <Txt x={166} y={214} size={7.8} fill={C.text}>
-            Ravi · ravi@company.com
+            Ryan · ryan@company.com
           </Txt>
           <Check x={281} y={204} size={13} />
         </Show>

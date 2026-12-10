@@ -162,7 +162,7 @@ export default function EarlyAccessForm() {
           </label>
           <label className={label}>
             Phone or WhatsApp (required)
-            <input name="phone" type="tel" required autoComplete="tel" className={field} placeholder="+91" />
+            <input name="phone" type="tel" required autoComplete="tel" className={field} placeholder="With country code" />
           </label>
         </div>
         <label className={label}>

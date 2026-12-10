@@ -12,7 +12,7 @@ import * as THREE from 'three';
 const CHANNELS = [
   { color: 0x25d366, from: new THREE.Vector3(-5.2, 2.6, -1.5) }, // WhatsApp
   { color: 0x8c9cff, from: new THREE.Vector3(5.4, 2.2, -2) }, // Website
-  { color: 0xd6a84e, from: new THREE.Vector3(-4.6, -2.8, 1) }, // Phone
+  { color: 0xffb678, from: new THREE.Vector3(-4.6, -2.8, 1) }, // Phone
 ];
 
 function glowTexture() {
@@ -117,7 +117,7 @@ export default function AgentCore({ className = '' }: { className?: string }) {
     world.add(nodes);
 
     // Orbit rings: the CRM ring (gold) and a faint outer ring.
-    const ringMat = track(new THREE.MeshBasicMaterial({ color: 0xd6a84e, transparent: true, opacity: 0.55 }));
+    const ringMat = track(new THREE.MeshBasicMaterial({ color: 0xffb678, transparent: true, opacity: 0.55 }));
     const crmRing = new THREE.Mesh(track(new THREE.TorusGeometry(3.6, 0.012, 8, 220)), ringMat);
     crmRing.rotation.set(Math.PI / 2.3, 0.3, 0);
     world.add(crmRing);
@@ -151,7 +151,7 @@ export default function AgentCore({ className = '' }: { className?: string }) {
     const spriteMats = CHANNELS.map((c) =>
       track(new THREE.SpriteMaterial({ map: glow, color: c.color, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })),
     );
-    const leadMat = track(new THREE.SpriteMaterial({ map: glow, color: 0xffd58a, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+    const leadMat = track(new THREE.SpriteMaterial({ map: glow, color: 0xffb678, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
 
     // Channel beacons where messages come from.
     CHANNELS.forEach((c, i) => {
@@ -177,7 +177,7 @@ export default function AgentCore({ className = '' }: { className?: string }) {
       const trailGeo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(40));
       const trail = new THREE.Line(
         trailGeo,
-        new THREE.LineBasicMaterial({ color: outgoing ? 0xffd58a : CHANNELS[i].color, transparent: true, opacity: 0.0 }),
+        new THREE.LineBasicMaterial({ color: outgoing ? 0xffb678 : CHANNELS[i].color, transparent: true, opacity: 0.0 }),
       );
       world.add(sprite, trail);
       packets.push({ sprite, curve, t: 0, speed: 0.22 + Math.random() * 0.12, trail });

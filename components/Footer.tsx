@@ -17,9 +17,8 @@ const columns = [
     heading: 'Talk to us',
     links: [
       { label: site.email, href: `mailto:${site.email}` },
-      { label: site.phoneDisplay, href: `tel:${site.phone}` },
       { label: 'WhatsApp', href: site.whatsappUrl },
-      { label: `Call our AI assistant: ${site.aiAssistantPhoneDisplay}`, href: `tel:${site.aiAssistantPhone}` },
+      { label: 'Call our AI assistant', href: `tel:${site.aiAssistantPhone}` },
     ],
   },
   {
@@ -39,7 +38,7 @@ export default function Footer() {
           <div>
             <Logo className="h-8 w-auto" />
             <p className="mt-5 max-w-[300px] leading-relaxed text-white/70">
-              The AI consultancy for Indian businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
+              The AI consultancy for growing businesses. We find where AI pays off, pilot it, then build and run it. Makers of Ferry.
             </p>
           </div>
 

@@ -97,14 +97,14 @@ export default function FerryDemo() {
         >
           {messages.map((m, i) =>
             m.from === 'visitor' ? (
-              <p key={i} className="ml-auto w-fit max-w-[82%] rounded-2xl rounded-br-md bg-signal px-3.5 py-2 text-white">
+              <p key={i} className="ml-auto w-fit max-w-[82%] rounded-2xl rounded-br-md bg-ferry px-3.5 py-2 text-white">
                 {m.text}
               </p>
             ) : (
               <div key={i} className="w-fit max-w-[88%] rounded-2xl rounded-bl-md bg-paper px-3.5 py-2">
                 {m.text}
                 {m.show && (
-                  <span className="mt-2 flex h-24 items-end rounded-xl bg-gradient-to-br from-signal-soft to-signal/30 p-2.5 text-xs font-semibold text-signal-deep">
+                  <span className="mt-2 flex h-24 items-end rounded-xl bg-gradient-to-br from-ferry-soft to-ferry/30 p-2.5 text-xs font-semibold text-ferry">
                     {m.show}
                   </span>
                 )}
@@ -125,7 +125,7 @@ export default function FerryDemo() {
             </p>
           )}
           {finished && (
-            <div className="mt-3 rounded-2xl border border-signal/30 bg-signal-soft p-4 text-sm">
+            <div className="mt-3 rounded-2xl border border-ferry/30 bg-ferry-soft p-4 text-sm">
               <p className="font-semibold text-ink">What {scenario.business} sees in the dashboard</p>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-ink-2">
                 {scenario.lead.map((l) => (
@@ -152,7 +152,7 @@ export default function FerryDemo() {
                 type="button"
                 disabled={typing}
                 onClick={() => choose(o.label, o.to)}
-                className="min-h-[40px] cursor-pointer rounded-full border border-signal/40 px-4 text-sm font-semibold text-signal-deep transition-colors hover:bg-signal hover:text-white disabled:cursor-default disabled:opacity-40"
+                className="min-h-[40px] cursor-pointer rounded-full border border-ferry/40 px-4 text-sm font-semibold text-ferry transition-colors hover:bg-ferry hover:text-white disabled:cursor-default disabled:opacity-40"
               >
                 {o.label}
               </button>

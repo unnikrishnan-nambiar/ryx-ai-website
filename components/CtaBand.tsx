@@ -13,7 +13,7 @@ export default function CtaBand({
   return (
     <section className="sky text-white">
       <div className="container-content border-b border-rule-night py-20 sm:py-28">
-        <h2 className="headline max-w-[860px] text-[40px] sm:text-[64px]">{title}</h2>
+        <h2 className="headline max-w-[860px] text-[40px] sm:text-[56px]">{title}</h2>
         <p className="lede mt-6 max-w-[560px] text-white/80">{body}</p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Button href="/contact" variant="light">

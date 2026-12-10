@@ -2,13 +2,14 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
 import EarlyAccessForm from '@/components/EarlyAccessForm';
+import VoiceDemo from '@/components/visuals/VoiceDemo';
 import { mailto, site } from '@/data/site';
 import { pageMetadata } from '@/lib/metadata';
 
 export const metadata = pageMetadata(
   '/contact',
   'Contact - RYX AI',
-  'Book a free discovery call with RYX AI, the AI consultancy for Indian businesses, or request early access to Ferry.'
+  'Book a free discovery call with RYX AI, the AI consultancy for growing businesses, or request early access to Ferry.'
 );
 
 const channels = [
@@ -17,14 +18,10 @@ const channels = [
     value: 'Ask for a time by email',
     href: mailto('Book a discovery call', "Hi RYX AI, I'd like to book a discovery call. Here's a bit about my business:\n\n"),
   },
-  { label: 'WhatsApp', value: site.phoneDisplay, href: site.whatsappUrl, external: true },
   { label: 'Email', value: site.email, href: `mailto:${site.email}` },
-  { label: 'Phone', value: site.phoneDisplay, href: `tel:${site.phone}` },
-  {
-    label: 'Talk to our AI assistant',
-    value: site.aiAssistantPhoneDisplay,
-    href: `tel:${site.aiAssistantPhone}`,
-  },
+  { label: 'WhatsApp', value: 'Message us on WhatsApp', href: site.whatsappUrl, external: true },
+  { label: 'Phone', value: 'Call us', href: `tel:${site.phone}` },
+  { label: 'Talk to our AI assistant', value: 'Call the voice AI', href: `tel:${site.aiAssistantPhone}` },
 ];
 
 export default function ContactPage() {
@@ -58,16 +55,24 @@ export default function ContactPage() {
             </ul>
           </div>
 
-          <div id="early-access" className="scroll-mt-24 rounded-[28px] bg-card p-6 sm:p-10">
-            <h2 className="font-display text-3xl font-bold tracking-tight">Ferry early access and enquiries</h2>
+          <div id="early-access" className="scroll-mt-24 rounded-[24px] bg-card p-6 sm:p-10">
+            <h2 className="font-display text-3xl font-bold tracking-tight">Tell us about your business</h2>
             <p className="mt-2 text-lg text-ink-2">
-              Ferry Starter is from ₹2,000 a month. Premium, at ₹5,000 a month, is coming soon.
+              Ferry early access is open, with pricing on request. Premium is coming soon.
             </p>
             <div className="mt-8">
               <EarlyAccessForm />
             </div>
           </div>
         </section>
+                {/* Live voice demo (moved from the home page) */}
+        <section className="relative overflow-hidden bg-[#070A1F] text-white">
+            <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_60%_at_80%_50%,rgba(140,156,255,0.25),transparent_70%)]" />
+            <div className="container-content relative py-24 sm:py-32">
+                <VoiceDemo />
+            </div>
+        </section>
+
       </main>
       <Footer />
     </>

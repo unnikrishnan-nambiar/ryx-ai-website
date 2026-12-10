@@ -32,8 +32,9 @@ them only from real, approved material.
 Feedback on the first redesign: too bland, no animation or 3D, reads like
 "agent builders", no visuals good enough to sell with. So:
 
-- **Positioning:** RYX AI is an AI company from India. The h1 is "AI that
-  grows Indian businesses." Agents and Ferry are the proof, not the headline.
+- **Positioning:** RYX AI is an AI consultancy, with no country in the
+  positioning (India mentions removed 2026-12-10 on request). The h1 is "The AI
+  consultancy for growing businesses." Agents and Ferry are the proof, not the headline.
 - **Look:** dark-first (#070A1F) with the RYX mark's blue-to-violet gradient
   (`.text-brand-gradient`), Ferry's gold (#D6A84E) on the Ferry page, and
   daylight sections for the dashboard, use cases and calculator.

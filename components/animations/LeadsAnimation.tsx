@@ -3,9 +3,9 @@ import { C, Card, Check, Flow, Pill, Show, Txt } from './kit';
 // Find prospects → enrich contacts → personal outreach → qualified leads in the CRM.
 const sources = ['LinkedIn', 'Google Maps', 'Company sites'];
 const prospects = [
-  { name: 'Anil K.', role: 'Ops Head · Apex Metals', color: '#7C5CFF', tag: 'Hot', fill: C.greenLight, text: C.green },
+  { name: 'Alex K.', role: 'Ops Head · Apex Metals', color: '#7C5CFF', tag: 'Hot', fill: C.greenLight, text: C.green },
   { name: 'Sara M.', role: 'COO · Nova Plastics', color: '#0EA5A4', tag: 'Warm', fill: C.amberLight, text: C.amber },
-  { name: 'Vikram R.', role: 'Plant Mgr · Kerala Tools', color: '#F08A24', tag: 'Later', fill: C.soft, text: C.muted },
+  { name: 'Victor R.', role: 'Plant Mgr · Apex Tools', color: '#F08A24', tag: 'Later', fill: C.soft, text: C.muted },
 ];
 const CARD_Y = [26, 96, 166];
 
@@ -82,7 +82,7 @@ export default function LeadsAnimation({ step }: { step: number }) {
           Meeting booked
         </Txt>
         <Txt x={370} y={224} size={8.5} fill="rgba(255,255,255,0.8)">
-          Anil K. · Thu 11:00
+          Alex K. · Thu 11:00
         </Txt>
       </Show>
       <Show on={step >= 3} delay={1.1}>

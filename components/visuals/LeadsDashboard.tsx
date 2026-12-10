@@ -7,10 +7,10 @@ import { useEffect, useRef, useState } from 'react';
 const week = [18, 26, 22, 34, 31, 42, 48];
 const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const leads = [
-  { name: 'Anjali M.', want: '2 BHK, Kakkanad', source: 'Website', tag: 'Hot', tone: 'bg-[#E3F5EB] text-[#1B6E45]' },
-  { name: 'Rahul P.', want: 'Site visit, Sat', source: 'WhatsApp', tag: 'Booked', tone: 'bg-signal-soft text-signal-deep' },
-  { name: 'Fathima S.', want: '3 BHK, under ₹1 Cr', source: 'Website', tag: 'Warm', tone: 'bg-gold-soft text-gold-deep' },
-  { name: 'Vivek R.', want: 'Rental, Edappally', source: 'Phone', tag: 'Later', tone: 'bg-paper text-ink-3' },
+  { name: 'Emma L.', want: '2-bed, waterfront', source: 'Website', tag: 'Hot', tone: 'bg-[#E3F5EB] text-[#1B6E45]' },
+  { name: 'Daniel P.', want: 'Site visit, Sat', source: 'WhatsApp', tag: 'Booked', tone: 'bg-ferry-soft text-ferry' },
+  { name: 'Sofia R.', want: '3-bed, under $900k', source: 'Website', tag: 'Warm', tone: 'bg-gold-soft text-gold-deep' },
+  { name: 'James K.', want: 'Rental, city centre', source: 'Phone', tag: 'Later', tone: 'bg-paper text-ink-3' },
 ];
 
 function useCountUp(target: number, run: boolean) {
@@ -72,8 +72,8 @@ export default function LeadsDashboard({ className = '' }: { className?: string 
           <svg viewBox="0 0 460 160" className="mt-2 w-full" role="img" aria-label="Leads per day, rising through the week">
             <defs>
               <linearGradient id="lead-area" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#3D5AFE" stopOpacity="0.28" />
-                <stop offset="100%" stopColor="#3D5AFE" stopOpacity="0" />
+                <stop offset="0%" stopColor="#0F5C55" stopOpacity="0.28" />
+                <stop offset="100%" stopColor="#0F5C55" stopOpacity="0" />
               </linearGradient>
             </defs>
             {[40, 75, 110].map((y) => (
@@ -83,7 +83,7 @@ export default function LeadsDashboard({ className = '' }: { className?: string 
             <path
               d={line}
               fill="none"
-              stroke="#3D5AFE"
+              stroke="#0F5C55"
               strokeWidth="3"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -92,7 +92,7 @@ export default function LeadsDashboard({ className = '' }: { className?: string 
             />
             {pts.map(([x, y], i) => (
               <g key={i}>
-                <circle cx={x} cy={y} r="4" fill="#fff" stroke="#3D5AFE" strokeWidth="2" style={{ opacity: inView ? 1 : 0, transition: `opacity 300ms ease ${300 + i * 150}ms` }} />
+                <circle cx={x} cy={y} r="4" fill="#fff" stroke="#0F5C55" strokeWidth="2" style={{ opacity: inView ? 1 : 0, transition: `opacity 300ms ease ${300 + i * 150}ms` }} />
                 <text x={x} y="156" textAnchor="middle" fontSize="11" fill="#676D8A">
                   {days[i]}
                 </text>

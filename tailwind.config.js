@@ -20,8 +20,12 @@ module.exports = {
           soft: '#E4E8FF',
           glow: '#8C9CFF',
         },
-        dawn: '#FFB36B',
-        // Ferry's accent, from the Ferry deck and the previous site.
+        dawn: '#FFB678', // the one shared orange; same as ember.light
+        // Ferry's accent: deep teal (2026-12-10, replaced gold on the Ferry
+        // page and sections). Gold stays for small warm highlights only.
+        ferry: { DEFAULT: '#0F5C55', deep: '#0A3F3B', light: '#6ED8C7', soft: '#E3F4F1' },
+        // Ferry wordmark and labels: premium orange (2026-12-10).
+        ember: { DEFAULT: '#F08A3C', light: '#FFB678', deep: '#C25A1E' },
         gold: { DEFAULT: '#D6A84E', soft: '#F6EBD3', deep: '#8A6620' },
         whatsapp: '#25D366',
         paper: '#F4F6FB',

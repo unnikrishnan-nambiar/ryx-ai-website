@@ -38,7 +38,7 @@ export default function VoiceDemo() {
   return (
     <div ref={ref} className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
       <div>
-        <h2 className="headline text-[40px] sm:text-[64px]">Call our AI right now</h2>
+        <h2 className="headline text-[40px] sm:text-[56px]">Call our AI right now</h2>
         <p className="lede mt-6 max-w-[520px] text-white/75">
           Ring the RYX AI voice assistant and ask it anything. This is the same AI
           your customers would talk to.
@@ -54,18 +54,18 @@ export default function VoiceDemo() {
             </svg>
           </span>
           <span>
-            <span className="block text-sm text-ink-2">Call the RYX AI assistant</span>
-            <span className="tnum block font-display text-2xl font-bold tracking-tight">{site.aiAssistantPhoneDisplay}</span>
+            <span className="block text-sm text-ink-2">Tap to call</span>
+            <span className="block font-display text-2xl font-bold tracking-tight">The RYX AI assistant</span>
           </span>
         </a>
       </div>
 
-      <div className="glass rounded-[28px] p-5 sm:p-7">
+      <div className="glass rounded-[24px] p-5 sm:p-7">
         <div className="flex h-14 items-center gap-1" aria-hidden>
           {bars.map((h, n) => (
             <span
               key={n}
-              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-gradient-to-t from-signal to-[#9b5cff]"
+              className="w-full origin-center animate-[wave_1.1s_ease-in-out_infinite] rounded-full bg-gradient-to-t from-signal to-[#8c9cff]"
               style={{ height: `${h * 100}%`, animationDelay: `${n * 45}ms` }}
             />
           ))}
