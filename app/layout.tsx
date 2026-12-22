@@ -89,7 +89,7 @@ export default function RootLayout({
         <script
           src="https://api.ferry.ryxai.in/static/embed.js"
           data-api="https://api.ferry.ryxai.in"
-          data-tenant="user-813a4b53"
+          data-tenant="ryxai"
           async
         />
       </body>
