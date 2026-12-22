@@ -85,11 +85,11 @@ export default function RootLayout({
         </a>
         <JsonLd data={organizationLd} />
         {children}
-        {/* RYX chat widget, same embed as the previous ryxai.in site. */}
+        {/* RYX chat widget (Ferry). */}
         <Script
-          src="https://35-243-214-78.sslip.io/static/embed.js"
-          data-api="https://35-243-214-78.sslip.io"
-          data-tenant="ryxai"
+          src="https://api.ferry.ryxai.in/static/embed.js"
+          data-api="https://api.ferry.ryxai.in"
+          data-tenant="user-813a4b53"
           strategy="afterInteractive"
         />
       </body>
