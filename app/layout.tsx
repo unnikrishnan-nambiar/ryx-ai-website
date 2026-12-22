@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import { Bricolage_Grotesque, Hanken_Grotesk } from 'next/font/google';
 import './globals.css';
 import { site } from '@/data/site';
@@ -85,12 +84,13 @@ export default function RootLayout({
         </a>
         <JsonLd data={organizationLd} />
         {children}
-        {/* RYX chat widget (Ferry). */}
-        <Script
+        {/* RYX chat widget (Ferry). A plain tag, so the snippet is in the
+            page HTML where Ferry's install check can find it. */}
+        <script
           src="https://api.ferry.ryxai.in/static/embed.js"
           data-api="https://api.ferry.ryxai.in"
           data-tenant="user-813a4b53"
-          strategy="afterInteractive"
+          async
         />
       </body>
     </html>
