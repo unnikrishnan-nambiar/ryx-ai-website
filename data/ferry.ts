@@ -31,8 +31,8 @@ export const ferryFeatures = [
     body: 'Conversation logs and metrics: visitors engaged, qualified leads, meetings booked and where chats drop off.',
   },
   {
-    title: 'SEO & AEO dashboard',
-    body: 'SEO and AEO analytics from a site crawl and Google Search Console: a site score, keyword opportunities and content gaps.',
+    title: 'Website health check',
+    body: 'Ferry checks your site the way search engines and AI answers see it: a site score and a list of what to fix.',
   },
 ];
 
@@ -68,7 +68,7 @@ export const ferryAnalytics = [
   {
     question: 'How do I grow it?',
     title: 'SEO & AEO',
-    body: 'A site score with findings, from Search Console and the same site crawl. Keyword opportunities, content gaps and AI growth tips.',
+    body: 'A site score with findings from the same site crawl, and tips to get found in search and AI answers.',
   },
 ];
 
